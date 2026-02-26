@@ -1,0 +1,2140 @@
+# -*- coding: utf-8 -*-
+
+################################################################################
+## Form generated from reading UI file 'sidebar2.ui'
+##
+## Created by: Qt User Interface Compiler version 6.7.2
+##
+## WARNING! All changes made in this file will be lost when recompiling UI file!
+################################################################################
+
+from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
+    QMetaObject, QObject, QPoint, QRect,
+    QSize, QTime, QUrl, Qt)
+from PySide6.QtGui import (QBrush, QColor, QConicalGradient, QCursor,
+    QFont, QFontDatabase, QGradient, QIcon,
+    QImage, QKeySequence, QLinearGradient, QPainter,
+    QPalette, QPixmap, QRadialGradient, QTransform)
+from PySide6.QtWidgets import (QAbstractItemView, QApplication, QCalendarWidget, QComboBox,
+    QFrame, QGridLayout, QHBoxLayout, QHeaderView,
+    QLabel, QLineEdit, QMainWindow, QPushButton,
+    QSizePolicy, QSpacerItem, QSplitter, QStackedWidget,
+    QTableWidget, QTableWidgetItem, QVBoxLayout, QWidget)
+import resources_rc
+
+class Ui_MainWindow(object):
+    def setupUi(self, MainWindow):
+        if not MainWindow.objectName():
+            MainWindow.setObjectName(u"MainWindow")
+        MainWindow.resize(1588, 897)
+        icon = QIcon()
+        icon.addFile(u":/icon/icons/50x50.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        MainWindow.setWindowIcon(icon)
+        MainWindow.setStyleSheet(u"background-color:rgb(244, 244, 244);")
+        self.centralwidget = QWidget(MainWindow)
+        self.centralwidget.setObjectName(u"centralwidget")
+        self.horizontalLayout_7 = QHBoxLayout(self.centralwidget)
+        self.horizontalLayout_7.setSpacing(0)
+        self.horizontalLayout_7.setObjectName(u"horizontalLayout_7")
+        self.horizontalLayout_7.setContentsMargins(0, 0, 0, 0)
+        self.icon_only_widget = QWidget(self.centralwidget)
+        self.icon_only_widget.setObjectName(u"icon_only_widget")
+        self.icon_only_widget.setMinimumSize(QSize(0, 0))
+        self.icon_only_widget.setStyleSheet(u"background-color:  rgb(88, 170, 214);\n"
+"\n"
+"")
+        self.verticalLayout_3 = QVBoxLayout(self.icon_only_widget)
+        self.verticalLayout_3.setSpacing(0)
+        self.verticalLayout_3.setObjectName(u"verticalLayout_3")
+        self.verticalLayout_3.setContentsMargins(9, 15, 9, 9)
+        self.horizontalLayout_2 = QHBoxLayout()
+        self.horizontalLayout_2.setObjectName(u"horizontalLayout_2")
+        self.logo1 = QLabel(self.icon_only_widget)
+        self.logo1.setObjectName(u"logo1")
+        self.logo1.setMinimumSize(QSize(50, 50))
+        self.logo1.setMaximumSize(QSize(50, 50))
+        self.logo1.setPixmap(QPixmap(u":/icon/icons/50x50.png"))
+        self.logo1.setScaledContents(True)
+
+        self.horizontalLayout_2.addWidget(self.logo1)
+
+
+        self.verticalLayout_3.addLayout(self.horizontalLayout_2)
+
+        self.verticalLayout = QVBoxLayout()
+        self.verticalLayout.setSpacing(15)
+        self.verticalLayout.setObjectName(u"verticalLayout")
+        self.verticalLayout.setContentsMargins(-1, 25, -1, -1)
+        self.dashboard_btn_1 = QPushButton(self.icon_only_widget)
+        self.dashboard_btn_1.setObjectName(u"dashboard_btn_1")
+        self.dashboard_btn_1.setStyleSheet(u"/* Normal state */\n"
+"QPushButton {\n"
+"    background-color: rgb(88, 170, 214); /* Button background color */\n"
+"    color: #ffffff;                     /* Font color set to white */\n"
+"    padding: 5px;\n"
+"    border-radius: 3px;\n"
+"    border: none;                      /* Remove default border */\n"
+"}\n"
+"\n"
+"/* Hovered state */\n"
+"QPushButton:hover {\n"
+"    background-color: rgb(18, 132, 219); /* Brighter blue when hovered */\n"
+"}\n"
+"\n"
+"/* Pressed state */\n"
+"QPushButton:pressed {\n"
+"    background-color: rgb(14, 106, 183); /* Darker blue when pressed */\n"
+"}\n"
+"\n"
+"/* Toggled state */\n"
+"QPushButton:checked {\n"
+"    background-color: rgb(18, 132, 219); /* Brighter blue to indicate toggled state */\n"
+"    color: #ffffff;                      /* Maintain white text color */\n"
+"}\n"
+"\n"
+"/* Hovered state when toggled */\n"
+"QPushButton:checked:hover {\n"
+"    background-color: rgb(16, 120, 200); /* Slightly different blue when hovered while toggled */\n"
+"}\n"
+"\n"
+"/* Pressed state w"
+                        "hen toggled */\n"
+"QPushButton:checked:pressed {\n"
+"    background-color: rgb(12, 95, 170);  /* Even darker blue when pressed while toggled */\n"
+"}\n"
+"")
+        icon1 = QIcon()
+        icon1.addFile(u":/icon/icons/dashboard_white.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.dashboard_btn_1.setIcon(icon1)
+        self.dashboard_btn_1.setIconSize(QSize(25, 25))
+        self.dashboard_btn_1.setCheckable(True)
+        self.dashboard_btn_1.setAutoExclusive(True)
+
+        self.verticalLayout.addWidget(self.dashboard_btn_1)
+
+        self.records_btn_1 = QPushButton(self.icon_only_widget)
+        self.records_btn_1.setObjectName(u"records_btn_1")
+        self.records_btn_1.setStyleSheet(u"/* Normal state */\n"
+"QPushButton {\n"
+"    background-color: rgb(88, 170, 214); /* Button background color */\n"
+"    color: #ffffff;                     /* Font color set to white */\n"
+"    padding: 5px;\n"
+"    border-radius: 3px;\n"
+"    border: none;                      /* Remove default border */\n"
+"}\n"
+"\n"
+"/* Hovered state */\n"
+"QPushButton:hover {\n"
+"    background-color: rgb(18, 132, 219); /* Brighter blue when hovered */\n"
+"}\n"
+"\n"
+"/* Pressed state */\n"
+"QPushButton:pressed {\n"
+"    background-color: rgb(14, 106, 183); /* Darker blue when pressed */\n"
+"}\n"
+"\n"
+"/* Toggled state */\n"
+"QPushButton:checked {\n"
+"    background-color: rgb(18, 132, 219); /* Brighter blue to indicate toggled state */\n"
+"    color: #ffffff;                      /* Maintain white text color */\n"
+"}\n"
+"\n"
+"/* Hovered state when toggled */\n"
+"QPushButton:checked:hover {\n"
+"    background-color: rgb(16, 120, 200); /* Slightly different blue when hovered while toggled */\n"
+"}\n"
+"\n"
+"/* Pressed state w"
+                        "hen toggled */\n"
+"QPushButton:checked:pressed {\n"
+"    background-color: rgb(12, 95, 170);  /* Even darker blue when pressed while toggled */\n"
+"}\n"
+"")
+        icon2 = QIcon()
+        icon2.addFile(u":/icon/icons/records_white.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.records_btn_1.setIcon(icon2)
+        self.records_btn_1.setIconSize(QSize(25, 25))
+        self.records_btn_1.setCheckable(True)
+        self.records_btn_1.setAutoExclusive(True)
+
+        self.verticalLayout.addWidget(self.records_btn_1)
+
+        self.settings_btn_1 = QPushButton(self.icon_only_widget)
+        self.settings_btn_1.setObjectName(u"settings_btn_1")
+        self.settings_btn_1.setStyleSheet(u"/* Normal state */\n"
+"QPushButton {\n"
+"    background-color: rgb(88, 170, 214); /* Button background color */\n"
+"    color: #ffffff;                     /* Font color set to white */\n"
+"    padding: 5px;\n"
+"    border-radius: 3px;\n"
+"    border: none;                      /* Remove default border */\n"
+"}\n"
+"\n"
+"/* Hovered state */\n"
+"QPushButton:hover {\n"
+"    background-color: rgb(18, 132, 219); /* Brighter blue when hovered */\n"
+"}\n"
+"\n"
+"/* Pressed state */\n"
+"QPushButton:pressed {\n"
+"    background-color: rgb(14, 106, 183); /* Darker blue when pressed */\n"
+"}\n"
+"\n"
+"/* Toggled state */\n"
+"QPushButton:checked {\n"
+"    background-color: rgb(18, 132, 219); /* Brighter blue to indicate toggled state */\n"
+"    color: #ffffff;                      /* Maintain white text color */\n"
+"}\n"
+"\n"
+"/* Hovered state when toggled */\n"
+"QPushButton:checked:hover {\n"
+"    background-color: rgb(16, 120, 200); /* Slightly different blue when hovered while toggled */\n"
+"}\n"
+"\n"
+"/* Pressed state w"
+                        "hen toggled */\n"
+"QPushButton:checked:pressed {\n"
+"    background-color: rgb(12, 95, 170);  /* Even darker blue when pressed while toggled */\n"
+"}\n"
+"")
+        icon3 = QIcon()
+        icon3.addFile(u":/icon/icons/settings_white.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.settings_btn_1.setIcon(icon3)
+        self.settings_btn_1.setIconSize(QSize(25, 25))
+        self.settings_btn_1.setCheckable(True)
+        self.settings_btn_1.setAutoExclusive(True)
+
+        self.verticalLayout.addWidget(self.settings_btn_1)
+
+
+        self.verticalLayout_3.addLayout(self.verticalLayout)
+
+        self.verticalSpacer = QSpacerItem(20, 509, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Expanding)
+
+        self.verticalLayout_3.addItem(self.verticalSpacer)
+
+        self.logout_btn_1 = QPushButton(self.icon_only_widget)
+        self.logout_btn_1.setObjectName(u"logout_btn_1")
+        self.logout_btn_1.setStyleSheet(u"/* Normal state */\n"
+"QPushButton {\n"
+"    background-color: rgb(88, 170, 214); /* Button background color */\n"
+"    color: #ffffff; /* Text color */\n"
+"    padding: 5px; /* Padding inside the button */\n"
+"    border-radius: 3px; /* Rounded corners */\n"
+"    font-family: 'Poppins'; /* Font family */\n"
+"    font-size: 11pt; /* Font size */\n"
+"    border: none; /* Remove border */\n"
+"}\n"
+"\n"
+"/* Hovered state */\n"
+"QPushButton:hover {\n"
+"    background-color: rgb(18, 132, 219); /* Background color when hovered */\n"
+"}\n"
+"\n"
+"/* Pressed state */\n"
+"QPushButton:pressed {\n"
+"    background-color: rgb(15, 105, 179); /* Background color when pressed */\n"
+"    color: #e0e0e0; /* Text color when pressed */\n"
+"}\n"
+"\n"
+"/* Disabled state */\n"
+"QPushButton:disabled {\n"
+"    background-color: rgb(200, 200, 200); /* Background color when disabled */\n"
+"    color: #a0a0a0; /* Text color when disabled */\n"
+"}\n"
+"\n"
+"/* Focused state */\n"
+"QPushButton:focus {\n"
+"    outline: none; /* Remove defaul"
+                        "t outline */\n"
+"}\n"
+"")
+        icon4 = QIcon()
+        icon4.addFile(u":/icon/icons/logout_white.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.logout_btn_1.setIcon(icon4)
+        self.logout_btn_1.setIconSize(QSize(25, 25))
+
+        self.verticalLayout_3.addWidget(self.logout_btn_1)
+
+
+        self.horizontalLayout_7.addWidget(self.icon_only_widget)
+
+        self.full_menu_widget = QWidget(self.centralwidget)
+        self.full_menu_widget.setObjectName(u"full_menu_widget")
+        self.full_menu_widget.setStyleSheet(u"background-color: rgb(88, 170, 214);\n"
+"color: white;\n"
+"padding-left: 0px;")
+        self.gridLayout_2 = QGridLayout(self.full_menu_widget)
+        self.gridLayout_2.setObjectName(u"gridLayout_2")
+        self.horizontalLayout = QHBoxLayout()
+        self.horizontalLayout.setObjectName(u"horizontalLayout")
+        self.logo_2 = QLabel(self.full_menu_widget)
+        self.logo_2.setObjectName(u"logo_2")
+        self.logo_2.setMaximumSize(QSize(50, 50))
+        self.logo_2.setPixmap(QPixmap(u":/icon/icons/50x50.png"))
+        self.logo_2.setScaledContents(True)
+
+        self.horizontalLayout.addWidget(self.logo_2)
+
+        self.verticalLayout_4 = QVBoxLayout()
+        self.verticalLayout_4.setSpacing(0)
+        self.verticalLayout_4.setObjectName(u"verticalLayout_4")
+        self.verticalLayout_4.setContentsMargins(-1, 9, -1, 9)
+        self.lgu_boac = QLabel(self.full_menu_widget)
+        self.lgu_boac.setObjectName(u"lgu_boac")
+        font = QFont()
+        font.setFamilies([u"Poppins"])
+        font.setPointSize(14)
+        font.setBold(True)
+        self.lgu_boac.setFont(font)
+
+        self.verticalLayout_4.addWidget(self.lgu_boac)
+
+        self.senior_citizen_portal = QLabel(self.full_menu_widget)
+        self.senior_citizen_portal.setObjectName(u"senior_citizen_portal")
+        font1 = QFont()
+        font1.setFamilies([u"Poppins Light"])
+        self.senior_citizen_portal.setFont(font1)
+
+        self.verticalLayout_4.addWidget(self.senior_citizen_portal)
+
+
+        self.horizontalLayout.addLayout(self.verticalLayout_4)
+
+
+        self.gridLayout_2.addLayout(self.horizontalLayout, 0, 0, 1, 1)
+
+        self.verticalLayout_2 = QVBoxLayout()
+        self.verticalLayout_2.setSpacing(15)
+        self.verticalLayout_2.setObjectName(u"verticalLayout_2")
+        self.verticalLayout_2.setContentsMargins(-1, 13, -1, -1)
+        self.dashboard_btn_2 = QPushButton(self.full_menu_widget)
+        self.dashboard_btn_2.setObjectName(u"dashboard_btn_2")
+        font2 = QFont()
+        font2.setFamilies([u"Poppins"])
+        font2.setPointSize(12)
+        font2.setBold(True)
+        self.dashboard_btn_2.setFont(font2)
+        self.dashboard_btn_2.setStyleSheet(u"/* Normal state */\n"
+"QPushButton {\n"
+"    background-color: rgb(88, 170, 214); /* Button background color */\n"
+"    color: #ffffff;                     /* Font color set to white */\n"
+"    padding: 5px;\n"
+"    border-radius: 3px;\n"
+"    border: none;                      /* Remove default border */\n"
+"}\n"
+"\n"
+"/* Hovered state */\n"
+"QPushButton:hover {\n"
+"    background-color: rgb(18, 132, 219); /* Brighter blue when hovered */\n"
+"}\n"
+"\n"
+"/* Pressed state */\n"
+"QPushButton:pressed {\n"
+"    background-color: rgb(14, 106, 183); /* Darker blue when pressed */\n"
+"}\n"
+"\n"
+"/* Toggled state */\n"
+"QPushButton:checked {\n"
+"    background-color: rgb(18, 132, 219); /* Brighter blue to indicate toggled state */\n"
+"    color: #ffffff;                      /* Maintain white text color */\n"
+"}\n"
+"\n"
+"/* Hovered state when toggled */\n"
+"QPushButton:checked:hover {\n"
+"    background-color: rgb(16, 120, 200); /* Slightly different blue when hovered while toggled */\n"
+"}\n"
+"\n"
+"/* Pressed state w"
+                        "hen toggled */\n"
+"QPushButton:checked:pressed {\n"
+"    background-color: rgb(12, 95, 170);  /* Even darker blue when pressed while toggled */\n"
+"}\n"
+"")
+        self.dashboard_btn_2.setIcon(icon1)
+        self.dashboard_btn_2.setIconSize(QSize(25, 25))
+        self.dashboard_btn_2.setCheckable(True)
+        self.dashboard_btn_2.setAutoExclusive(True)
+
+        self.verticalLayout_2.addWidget(self.dashboard_btn_2)
+
+        self.records_btn_2 = QPushButton(self.full_menu_widget)
+        self.records_btn_2.setObjectName(u"records_btn_2")
+        self.records_btn_2.setFont(font2)
+        self.records_btn_2.setStyleSheet(u"/* Normal state */\n"
+"QPushButton {\n"
+"    background-color: rgb(88, 170, 214); /* Button background color */\n"
+"    color: #ffffff;                     /* Font color set to white */\n"
+"    padding: 5px;\n"
+"    border-radius: 3px;\n"
+"    padding-left: -20px;\n"
+"    border: none;                      /* Remove default border */\n"
+"}\n"
+"\n"
+"/* Hovered state */\n"
+"QPushButton:hover {\n"
+"    background-color: rgb(18, 132, 219); /* Brighter blue when hovered */\n"
+"}\n"
+"\n"
+"/* Pressed state */\n"
+"QPushButton:pressed {\n"
+"    background-color: rgb(14, 106, 183); /* Darker blue when pressed */\n"
+"}\n"
+"\n"
+"/* Toggled state */\n"
+"QPushButton:checked {\n"
+"    background-color: rgb(18, 132, 219); /* Brighter blue to indicate toggled state */\n"
+"    color: #ffffff;                      /* Maintain white text color */\n"
+"}\n"
+"\n"
+"/* Hovered state when toggled */\n"
+"QPushButton:checked:hover {\n"
+"    background-color: rgb(16, 120, 200); /* Slightly different blue when hovered while toggled */\n"
+""
+                        "}\n"
+"\n"
+"/* Pressed state when toggled */\n"
+"QPushButton:checked:pressed {\n"
+"    background-color: rgb(12, 95, 170);  /* Even darker blue when pressed while toggled */\n"
+"}\n"
+"")
+        self.records_btn_2.setIcon(icon2)
+        self.records_btn_2.setIconSize(QSize(25, 25))
+        self.records_btn_2.setCheckable(True)
+        self.records_btn_2.setAutoExclusive(True)
+
+        self.verticalLayout_2.addWidget(self.records_btn_2)
+
+        self.settings_btn_2 = QPushButton(self.full_menu_widget)
+        self.settings_btn_2.setObjectName(u"settings_btn_2")
+        self.settings_btn_2.setFont(font2)
+        self.settings_btn_2.setStyleSheet(u"/* Normal state */\n"
+"QPushButton {\n"
+"    background-color: rgb(88, 170, 214); /* Button background color */\n"
+"    color: #ffffff;                     /* Font color set to white */\n"
+"    padding: 5px;\n"
+"    border-radius: 3px;\n"
+"    padding-left: -20px;\n"
+"    border: none;                      /* Remove default border */\n"
+"}\n"
+"\n"
+"/* Hovered state */\n"
+"QPushButton:hover {\n"
+"    background-color: rgb(18, 132, 219); /* Brighter blue when hovered */\n"
+"}\n"
+"\n"
+"/* Pressed state */\n"
+"QPushButton:pressed {\n"
+"    background-color: rgb(14, 106, 183); /* Darker blue when pressed */\n"
+"}\n"
+"\n"
+"/* Toggled state */\n"
+"QPushButton:checked {\n"
+"    background-color: rgb(18, 132, 219); /* Brighter blue to indicate toggled state */\n"
+"    color: #ffffff;                      /* Maintain white text color */\n"
+"}\n"
+"\n"
+"/* Hovered state when toggled */\n"
+"QPushButton:checked:hover {\n"
+"    background-color: rgb(16, 120, 200); /* Slightly different blue when hovered while toggled */\n"
+""
+                        "}\n"
+"\n"
+"/* Pressed state when toggled */\n"
+"QPushButton:checked:pressed {\n"
+"    background-color: rgb(12, 95, 170);  /* Even darker blue when pressed while toggled */\n"
+"}\n"
+"")
+        icon5 = QIcon()
+        icon5.addFile(u":/icon/icons/summary.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.settings_btn_2.setIcon(icon5)
+        self.settings_btn_2.setIconSize(QSize(25, 25))
+        self.settings_btn_2.setCheckable(True)
+        self.settings_btn_2.setAutoExclusive(True)
+
+        self.verticalLayout_2.addWidget(self.settings_btn_2)
+
+
+        self.gridLayout_2.addLayout(self.verticalLayout_2, 1, 0, 1, 1)
+
+        self.logout_btn_2 = QPushButton(self.full_menu_widget)
+        self.logout_btn_2.setObjectName(u"logout_btn_2")
+        font3 = QFont()
+        font3.setFamilies([u"Poppins"])
+        font3.setPointSize(11)
+        font3.setBold(True)
+        self.logout_btn_2.setFont(font3)
+        self.logout_btn_2.setStyleSheet(u"/* Normal state */\n"
+"QPushButton {\n"
+"    background-color: rgb(88, 170, 214); /* Button background color */\n"
+"    color: #ffffff; /* Text color */\n"
+"    padding: 5px; /* Padding inside the button */\n"
+"    border-radius: 3px; /* Rounded corners */\n"
+"    font-family: 'Poppins'; /* Font family */\n"
+"    font-size: 11pt; /* Font size */\n"
+"    border: none; /* Remove border */\n"
+"}\n"
+"\n"
+"/* Hovered state */\n"
+"QPushButton:hover {\n"
+"    background-color: rgb(18, 132, 219); /* Background color when hovered */\n"
+"}\n"
+"\n"
+"/* Pressed state */\n"
+"QPushButton:pressed {\n"
+"    background-color: rgb(15, 105, 179); /* Background color when pressed */\n"
+"    color: #e0e0e0; /* Text color when pressed */\n"
+"}\n"
+"\n"
+"/* Disabled state */\n"
+"QPushButton:disabled {\n"
+"    background-color: rgb(200, 200, 200); /* Background color when disabled */\n"
+"    color: #a0a0a0; /* Text color when disabled */\n"
+"}\n"
+"\n"
+"/* Focused state */\n"
+"QPushButton:focus {\n"
+"    outline: none; /* Remove defaul"
+                        "t outline */\n"
+"}\n"
+"")
+        self.logout_btn_2.setIcon(icon4)
+        self.logout_btn_2.setIconSize(QSize(25, 25))
+
+        self.gridLayout_2.addWidget(self.logout_btn_2, 3, 0, 1, 1)
+
+        self.verticalSpacer_2 = QSpacerItem(20, 488, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Expanding)
+
+        self.gridLayout_2.addItem(self.verticalSpacer_2, 2, 0, 1, 1)
+
+
+        self.horizontalLayout_7.addWidget(self.full_menu_widget)
+
+        self.rightside_widget_holder = QWidget(self.centralwidget)
+        self.rightside_widget_holder.setObjectName(u"rightside_widget_holder")
+        self.rightside_widget_holder.setStyleSheet(u"background-color: rgb(252, 252, 252);")
+        self.verticalLayout_5 = QVBoxLayout(self.rightside_widget_holder)
+        self.verticalLayout_5.setSpacing(0)
+        self.verticalLayout_5.setObjectName(u"verticalLayout_5")
+        self.verticalLayout_5.setContentsMargins(0, 0, 0, 0)
+        self.widget = QWidget(self.rightside_widget_holder)
+        self.widget.setObjectName(u"widget")
+        self.widget.setMinimumSize(QSize(0, 40))
+        self.widget.setStyleSheet(u"color: rgb(0, 0, 0);\n"
+"")
+        self.gridLayout_6 = QGridLayout(self.widget)
+        self.gridLayout_6.setObjectName(u"gridLayout_6")
+        self.gridLayout_6.setContentsMargins(-1, 20, -1, -1)
+        self.profile_btn = QPushButton(self.widget)
+        self.profile_btn.setObjectName(u"profile_btn")
+        self.profile_btn.setStyleSheet(u"QPushButton{\n"
+"	border: none;\n"
+"}\n"
+"\n"
+"\n"
+"")
+        icon6 = QIcon()
+        icon6.addFile(u":/icon/icons/admin.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.profile_btn.setIcon(icon6)
+        self.profile_btn.setIconSize(QSize(45, 45))
+        self.profile_btn.setCheckable(False)
+
+        self.gridLayout_6.addWidget(self.profile_btn, 0, 4, 1, 1)
+
+        self.verticalLayout_6 = QVBoxLayout()
+        self.verticalLayout_6.setObjectName(u"verticalLayout_6")
+        self.username_label = QLabel(self.widget)
+        self.username_label.setObjectName(u"username_label")
+        self.username_label.setMinimumSize(QSize(184, 43))
+        self.username_label.setMaximumSize(QSize(184, 41))
+        font4 = QFont()
+        font4.setFamilies([u"Poppins"])
+        font4.setPointSize(20)
+        font4.setBold(True)
+        self.username_label.setFont(font4)
+        self.username_label.setStyleSheet(u"background-color: none;")
+
+        self.verticalLayout_6.addWidget(self.username_label)
+
+
+        self.gridLayout_6.addLayout(self.verticalLayout_6, 0, 1, 1, 1)
+
+        self.collapse_btn = QPushButton(self.widget)
+        self.collapse_btn.setObjectName(u"collapse_btn")
+        self.collapse_btn.setMinimumSize(QSize(50, 50))
+        self.collapse_btn.setMaximumSize(QSize(50, 50))
+        self.collapse_btn.setStyleSheet(u"/* Normal state */\n"
+"QPushButton {\n"
+"    color: #ffffff;                     /* Font color set to white */\n"
+"    padding: 5px;\n"
+"    border-radius: 3px;\n"
+"}\n"
+"\n"
+"/* Hovered state */\n"
+"QPushButton:hover {\n"
+"    background-color:rgb(206, 206, 206); /* Darker background when hovered */\n"
+"}\n"
+"\n"
+"/* Pressed state */\n"
+"QPushButton:pressed {\n"
+"        background-color:rgb(236, 236, 236); /* Background color when pressed */\n"
+"}\n"
+"")
+        icon7 = QIcon()
+        icon7.addFile(u":/icon/icons/lines_black.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.collapse_btn.setIcon(icon7)
+        self.collapse_btn.setCheckable(True)
+        self.collapse_btn.setAutoExclusive(False)
+
+        self.gridLayout_6.addWidget(self.collapse_btn, 0, 0, 1, 1)
+
+        self.horizontalSpacer_2 = QSpacerItem(675, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+
+        self.gridLayout_6.addItem(self.horizontalSpacer_2, 0, 2, 1, 1)
+
+        self.verticalLayout_7 = QVBoxLayout()
+        self.verticalLayout_7.setObjectName(u"verticalLayout_7")
+        self.date_label = QLabel(self.widget)
+        self.date_label.setObjectName(u"date_label")
+        self.date_label.setMaximumSize(QSize(154, 16))
+        font5 = QFont()
+        font5.setFamilies([u"Poppins"])
+        font5.setPointSize(12)
+        font5.setBold(False)
+        self.date_label.setFont(font5)
+
+        self.verticalLayout_7.addWidget(self.date_label)
+
+        self.time_label = QLabel(self.widget)
+        self.time_label.setObjectName(u"time_label")
+        self.time_label.setMaximumSize(QSize(154, 16))
+        self.time_label.setFont(font5)
+
+        self.verticalLayout_7.addWidget(self.time_label)
+
+
+        self.gridLayout_6.addLayout(self.verticalLayout_7, 0, 3, 1, 1)
+
+
+        self.verticalLayout_5.addWidget(self.widget)
+
+        self.stackedWidget = QStackedWidget(self.rightside_widget_holder)
+        self.stackedWidget.setObjectName(u"stackedWidget")
+        self.dashboard_frame = QWidget()
+        self.dashboard_frame.setObjectName(u"dashboard_frame")
+        self.gridLayout_4 = QGridLayout(self.dashboard_frame)
+        self.gridLayout_4.setObjectName(u"gridLayout_4")
+        self.widget_2 = QWidget(self.dashboard_frame)
+        self.widget_2.setObjectName(u"widget_2")
+        self.widget_total = QWidget(self.widget_2)
+        self.widget_total.setObjectName(u"widget_total")
+        self.widget_total.setGeometry(QRect(30, 60, 451, 311))
+        self.pushButton_3 = QPushButton(self.widget_total)
+        self.pushButton_3.setObjectName(u"pushButton_3")
+        self.pushButton_3.setGeometry(QRect(11, 11, 421, 141))
+        self.pushButton_3.setFont(font4)
+        self.pushButton_3.setStyleSheet(u"QPushButton {\n"
+"    background-color: none;\n"
+"    color: #16425b;\n"
+"    border: none;\n"
+"    border-radius: 20px;\n"
+"    border: 2px solid #16425b;\n"
+"	padding-top: 40px;\n"
+"	padding-left: -280px;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #81C3D7;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #2F6690;\n"
+"}\n"
+"")
+        icon8 = QIcon()
+        icon8.addFile(u":/icon/icons/GROUP.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.pushButton_3.setIcon(icon8)
+        self.pushButton_3.setIconSize(QSize(75, 75))
+        self.total = QLabel(self.widget_total)
+        self.total.setObjectName(u"total")
+        self.total.setGeometry(QRect(260, 30, 71, 41))
+        self.total.setMinimumSize(QSize(71, 41))
+        self.total.setMaximumSize(QSize(71, 41))
+        font6 = QFont()
+        font6.setFamilies([u"Poppins"])
+        font6.setPointSize(20)
+        font6.setBold(False)
+        self.total.setFont(font6)
+        self.total.setStyleSheet(u"background-color: none;\n"
+"    color: #16425b;")
+        self.total_senior_label = QLabel(self.widget_total)
+        self.total_senior_label.setObjectName(u"total_senior_label")
+        self.total_senior_label.setGeometry(QRect(130, 30, 131, 41))
+        self.total_senior_label.setMinimumSize(QSize(71, 41))
+        font7 = QFont()
+        font7.setFamilies([u"Poppins"])
+        font7.setPointSize(26)
+        font7.setBold(True)
+        self.total_senior_label.setFont(font7)
+        self.total_senior_label.setStyleSheet(u"background-color: none;\n"
+"    color: #16425b;")
+        self.label_14 = QLabel(self.widget_total)
+        self.label_14.setObjectName(u"label_14")
+        self.label_14.setGeometry(QRect(190, 110, 221, 21))
+        font8 = QFont()
+        font8.setFamilies([u"Poppins"])
+        font8.setPointSize(16)
+        font8.setBold(False)
+        self.label_14.setFont(font8)
+        self.label_14.setStyleSheet(u"background-color: none;\n"
+"    color: #16425b;")
+        self.total_male = QLabel(self.widget_total)
+        self.total_male.setObjectName(u"total_male")
+        self.total_male.setGeometry(QRect(109, 249, 71, 41))
+        self.total_male.setMinimumSize(QSize(71, 41))
+        self.total_male.setMaximumSize(QSize(71, 41))
+        self.total_male.setFont(font6)
+        self.total_male.setStyleSheet(u"background-color: none;\n"
+"    color: #16425b;")
+        self.pushButton = QPushButton(self.widget_total)
+        self.pushButton.setObjectName(u"pushButton")
+        self.pushButton.setGeometry(QRect(10, 160, 205, 141))
+        self.pushButton.setFont(font4)
+        self.pushButton.setStyleSheet(u"QPushButton {\n"
+"    background-color: none;\n"
+"    color: #16425b;\n"
+"    border: none;\n"
+"    border-radius: 20px;\n"
+"    border: 2px solid #16425b;\n"
+"	padding-top: 40px;\n"
+"	padding-left: -130px;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #81C3D7;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #2F6690;\n"
+"}\n"
+"")
+        icon9 = QIcon()
+        icon9.addFile(u":/icon/icons/male.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.pushButton.setIcon(icon9)
+        self.pushButton.setIconSize(QSize(75, 75))
+        self.male_label = QLabel(self.widget_total)
+        self.male_label.setObjectName(u"male_label")
+        self.male_label.setGeometry(QRect(100, 180, 101, 41))
+        self.male_label.setMinimumSize(QSize(71, 41))
+        self.male_label.setFont(font7)
+        self.male_label.setStyleSheet(u"background: none;\n"
+"    color: #16425b;")
+        self.total_female = QLabel(self.widget_total)
+        self.total_female.setObjectName(u"total_female")
+        self.total_female.setGeometry(QRect(329, 249, 71, 41))
+        self.total_female.setMinimumSize(QSize(71, 41))
+        self.total_female.setMaximumSize(QSize(71, 41))
+        self.total_female.setFont(font6)
+        self.total_female.setStyleSheet(u"background-color: none;\n"
+"    color: #16425b;")
+        self.pushButton_2 = QPushButton(self.widget_total)
+        self.pushButton_2.setObjectName(u"pushButton_2")
+        self.pushButton_2.setGeometry(QRect(230, 160, 205, 141))
+        self.pushButton_2.setFont(font4)
+        self.pushButton_2.setStyleSheet(u"QPushButton {\n"
+"    background-color: none;\n"
+"    color: #16425b;\n"
+"    border: none;\n"
+"    border-radius: 20px;\n"
+"    border: 2px solid #16425b;\n"
+"	padding-top: 40px;\n"
+"	padding-left: -130px;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #81C3D7;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #2F6690;\n"
+"}\n"
+"")
+        icon10 = QIcon()
+        icon10.addFile(u":/icon/icons/female.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.pushButton_2.setIcon(icon10)
+        self.pushButton_2.setIconSize(QSize(75, 75))
+        self.female_label = QLabel(self.widget_total)
+        self.female_label.setObjectName(u"female_label")
+        self.female_label.setGeometry(QRect(290, 180, 141, 41))
+        self.female_label.setMinimumSize(QSize(71, 41))
+        self.female_label.setFont(font7)
+        self.female_label.setStyleSheet(u"background-color: none;\n"
+"    color: #16425b;")
+        self.pushButton_2.raise_()
+        self.pushButton.raise_()
+        self.pushButton_3.raise_()
+        self.total.raise_()
+        self.total_senior_label.raise_()
+        self.label_14.raise_()
+        self.total_male.raise_()
+        self.male_label.raise_()
+        self.total_female.raise_()
+        self.female_label.raise_()
+        self.widget_5 = QWidget(self.widget_2)
+        self.widget_5.setObjectName(u"widget_5")
+        self.widget_5.setGeometry(QRect(30, 390, 431, 351))
+        self.widget_5.setStyleSheet(u"")
+        self.pushButton_7 = QPushButton(self.widget_5)
+        self.pushButton_7.setObjectName(u"pushButton_7")
+        self.pushButton_7.setGeometry(QRect(20, 10, 251, 141))
+        self.pushButton_7.setFont(font4)
+        self.pushButton_7.setStyleSheet(u"QPushButton {\n"
+"    background-color: none;\n"
+"    color: #16425b;\n"
+"    border: none;\n"
+"    border-radius: 20px;\n"
+"    border: 2px solid #16425b;\n"
+"	padding-top: 40px;\n"
+"	padding-left: -150px;\n"
+"}\n"
+"\n"
+"QPushButton:hover {\n"
+"    background-color: #81C3D7;\n"
+"}\n"
+"\n"
+"QPushButton:pressed {\n"
+"    background-color: #2F6690;\n"
+"}\n"
+"")
+        self.pushButton_7.setIcon(icon5)
+        self.pushButton_7.setIconSize(QSize(75, 75))
+        self.sum_label_3 = QLabel(self.widget_5)
+        self.sum_label_3.setObjectName(u"sum_label_3")
+        self.sum_label_3.setGeometry(QRect(80, 20, 173, 34))
+        self.sum_label_3.setFont(font)
+        self.sum_label_3.setStyleSheet(u"background-color: none;\n"
+"    color: #16425b;")
+        self.sum_label_4 = QLabel(self.widget_5)
+        self.sum_label_4.setObjectName(u"sum_label_4")
+        self.sum_label_4.setGeometry(QRect(100, 50, 116, 34))
+        self.sum_label_4.setFont(font)
+        self.sum_label_4.setStyleSheet(u"background-color: none;\n"
+"    color: #16425b;")
+        self.sum_label_5 = QLabel(self.widget_5)
+        self.sum_label_5.setObjectName(u"sum_label_5")
+        self.sum_label_5.setGeometry(QRect(140, 80, 75, 34))
+        self.sum_label_5.setFont(font)
+        self.sum_label_5.setStyleSheet(u"background-color: none;\n"
+"    color: #16425b;")
+        self.calendarWidget = QCalendarWidget(self.widget_2)
+        self.calendarWidget.setObjectName(u"calendarWidget")
+        self.calendarWidget.setGeometry(QRect(540, 10, 581, 361))
+        font9 = QFont()
+        font9.setFamilies([u"Poppins"])
+        font9.setPointSize(12)
+        self.calendarWidget.setFont(font9)
+        self.calendarWidget.setStyleSheet(u"QCalendarWidget {\n"
+"    background-color: #D9DCD6;\n"
+"    border: 2px solid #2F6690;\n"
+"    border-radius: 10px;\n"
+"    color: black; /* Hard-code text color to black */\n"
+"}\n"
+"\n"
+"/* General QToolButton settings */\n"
+"QCalendarWidget QToolButton {\n"
+"    background-color: none;\n"
+"    color: white;\n"
+"    border: none;\n"
+"    border-radius: 5px;\n"
+"    padding: 5px 10px;\n"
+"    font-size: 14px;\n"
+"}\n"
+"\n"
+"QCalendarWidget QToolButton:hover {\n"
+"    background-color: #3A7CA5;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"QCalendarWidget QToolButton:pressed {\n"
+"    background-color: #16425B;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"/* Prev/Next month buttons */\n"
+"QCalendarWidget QToolButton#qt_calendar_prevmonth, \n"
+"QCalendarWidget QToolButton#qt_calendar_nextmonth {\n"
+"    border-radius: 15px;\n"
+"    width: 30px;\n"
+"    height: 30px;\n"
+"}\n"
+"\n"
+"QCalendarWidget QToolButton#qt_calendar_prevmonth:hover, \n"
+"QCalendarWidget QToolButton#qt_calendar_nextmonth:hover {\n"
+"    background-color: #3"
+                        "A7CA5;\n"
+"}\n"
+"\n"
+"QCalendarWidget QToolButton#qt_calendar_prevmonth:pressed, \n"
+"QCalendarWidget QToolButton#qt_calendar_nextmonth:pressed {\n"
+"    background-color: #2F6690;\n"
+"}\n"
+"\n"
+"/* Selected item in the calendar view */\n"
+"QCalendarWidget QAbstractItemView::item:selected {\n"
+"    background-color: #2F6690;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"QCalendarWidget QAbstractItemView {\n"
+"    selection-background-color: #2F6690;\n"
+"    selection-color: white;\n"
+"    border: none;\n"
+"    background-color: #ffffff;\n"
+"    gridline-color: #D9DCD6;\n"
+"    alternate-background-color: #f7f7f7;\n"
+"    color: black;\n"
+"}\n"
+"\n"
+"QCalendarWidget QAbstractItemView:disabled {\n"
+"    color: #b1b1b1;\n"
+"}\n"
+"\n"
+"/* SpinBox styles */\n"
+"QCalendarWidget QSpinBox {\n"
+"    margin: 2px;\n"
+"    border: 2px solid #2F6690;\n"
+"    border-radius: 5px;\n"
+"    padding: 2px;\n"
+"    background-color: #ffffff;\n"
+"    color: black; /* Hard-code text color to black */\n"
+"}\n"
+"\n"
+"/* Stronger targeting of t"
+                        "he text in the SpinBox */\n"
+"QCalendarWidget QSpinBox QAbstractItemView {\n"
+"    color: black; /* Ensure text color is black */\n"
+"}\n"
+"\n"
+"QCalendarWidget QSpinBox::up-button, \n"
+"QCalendarWidget QSpinBox::down-button {\n"
+"    subcontrol-origin: border;\n"
+"    width: 16px;\n"
+"    border-radius: 0px;\n"
+"    color: black;\n"
+"}\n"
+"\n"
+"QCalendarWidget QSpinBox::up-button:hover,\n"
+"QCalendarWidget QSpinBox::down-button:hover {\n"
+"    background-color: #3A7CA5;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"QCalendarWidget QSpinBox::up-button:pressed,\n"
+"QCalendarWidget QSpinBox::down-button:pressed {\n"
+"    background-color: #16425B;\n"
+"    color: white;\n"
+"}\n"
+"\n"
+"/* SpinBox arrows */\n"
+"QCalendarWidget QSpinBox::up-arrow,\n"
+"QCalendarWidget QSpinBox::down-arrow {\n"
+"    width: 10px;\n"
+"    height: 10px;\n"
+"    color: black; /* Hard-code arrow color to black */\n"
+"}\n"
+"\n"
+"/* Navigation bar background color */\n"
+"QCalendarWidget QWidget#qt_calendar_navigationbar {\n"
+"    background-color: #1"
+                        "6425B;\n"
+"    border-bottom: 2px solid #2F6690;\n"
+"}\n"
+"")
+        self.female_label_3 = QLabel(self.widget_2)
+        self.female_label_3.setObjectName(u"female_label_3")
+        self.female_label_3.setGeometry(QRect(560, 410, 541, 71))
+        self.female_label_3.setMinimumSize(QSize(71, 41))
+        self.female_label_3.setFont(font7)
+        self.female_label_3.setStyleSheet(u"background-color: rgb(22, 66, 91);\n"
+"color: rgb(255, 255, 255);\n"
+"border: none;")
+        self.female_label_3.setAlignment(Qt.AlignCenter)
+        self.label_8 = QLabel(self.widget_2)
+        self.label_8.setObjectName(u"label_8")
+        self.label_8.setGeometry(QRect(610, 418, 51, 51))
+        self.label_8.setStyleSheet(u"background-color: none;\n"
+"")
+        self.label_8.setPixmap(QPixmap(u":/icon/icons/notice.png"))
+        self.label_8.setScaledContents(True)
+        self.label_9 = QLabel(self.widget_2)
+        self.label_9.setObjectName(u"label_9")
+        self.label_9.setGeometry(QRect(540, 400, 581, 341))
+        self.label_9.setStyleSheet(u"background-color: none;\n"
+"border: 3px solid rgb(22, 66, 91);")
+        self.name_birthday = QLabel(self.widget_2)
+        self.name_birthday.setObjectName(u"name_birthday")
+        self.name_birthday.setGeometry(QRect(570, 520, 261, 41))
+        font10 = QFont()
+        font10.setFamilies([u"Poppins"])
+        font10.setPointSize(14)
+        font10.setBold(False)
+        self.name_birthday.setFont(font10)
+        self.name_birthday.setStyleSheet(u"background-color: none;\n"
+"    color: #16425b;")
+        self.date_birthday = QLabel(self.widget_2)
+        self.date_birthday.setObjectName(u"date_birthday")
+        self.date_birthday.setGeometry(QRect(990, 520, 101, 41))
+        self.date_birthday.setFont(font10)
+        self.date_birthday.setStyleSheet(u"background-color: none;\n"
+"    color: #16425b;")
+        self.label_10 = QLabel(self.widget_2)
+        self.label_10.setObjectName(u"label_10")
+        self.label_10.setGeometry(QRect(560, 520, 541, 41))
+        self.label_10.setStyleSheet(u"background-color: #f1f1f1;")
+        self.label_9.raise_()
+        self.label_10.raise_()
+        self.widget_5.raise_()
+        self.widget_total.raise_()
+        self.calendarWidget.raise_()
+        self.female_label_3.raise_()
+        self.label_8.raise_()
+        self.name_birthday.raise_()
+        self.date_birthday.raise_()
+
+        self.gridLayout_4.addWidget(self.widget_2, 0, 0, 1, 1)
+
+        self.stackedWidget.addWidget(self.dashboard_frame)
+        self.record_frame = QWidget()
+        self.record_frame.setObjectName(u"record_frame")
+        self.record_frame.setStyleSheet(u"")
+        self.gridLayout_3 = QGridLayout(self.record_frame)
+        self.gridLayout_3.setObjectName(u"gridLayout_3")
+        self.widget_3 = QWidget(self.record_frame)
+        self.widget_3.setObjectName(u"widget_3")
+        self.gridLayout_8 = QGridLayout(self.widget_3)
+        self.gridLayout_8.setSpacing(0)
+        self.gridLayout_8.setObjectName(u"gridLayout_8")
+        self.gridLayout_8.setContentsMargins(0, 0, 0, 0)
+        self.widget_4 = QWidget(self.widget_3)
+        self.widget_4.setObjectName(u"widget_4")
+        self.gridLayout = QGridLayout(self.widget_4)
+        self.gridLayout.setSpacing(0)
+        self.gridLayout.setObjectName(u"gridLayout")
+        self.gridLayout.setContentsMargins(0, 9, 0, 0)
+        self.header_masterlist = QWidget(self.widget_4)
+        self.header_masterlist.setObjectName(u"header_masterlist")
+        self.header_masterlist.setStyleSheet(u"color: rgb(0, 0, 0);")
+        self.gridLayout_7 = QGridLayout(self.header_masterlist)
+        self.gridLayout_7.setObjectName(u"gridLayout_7")
+        self.label_3 = QLabel(self.header_masterlist)
+        self.label_3.setObjectName(u"label_3")
+        self.label_3.setFont(font4)
+        self.label_3.setStyleSheet(u"color: black;")
+
+        self.gridLayout_7.addWidget(self.label_3, 0, 0, 1, 2)
+
+        self.horizontalLayout_4 = QHBoxLayout()
+        self.horizontalLayout_4.setObjectName(u"horizontalLayout_4")
+        self.label_4 = QLabel(self.header_masterlist)
+        self.label_4.setObjectName(u"label_4")
+        self.label_4.setMaximumSize(QSize(104, 36))
+        self.label_4.setFont(font3)
+
+        self.horizontalLayout_4.addWidget(self.label_4)
+
+        self.comboBox_gender = QComboBox(self.header_masterlist)
+        self.comboBox_gender.addItem("")
+        self.comboBox_gender.addItem("")
+        self.comboBox_gender.addItem("")
+        self.comboBox_gender.setObjectName(u"comboBox_gender")
+        self.comboBox_gender.setMinimumSize(QSize(79, 27))
+        self.comboBox_gender.setMaximumSize(QSize(79, 16777215))
+        font11 = QFont()
+        font11.setFamilies([u"Poppins"])
+        font11.setPointSize(10)
+        font11.setBold(False)
+        self.comboBox_gender.setFont(font11)
+        self.comboBox_gender.setStyleSheet(u"#comboBox_gender {\n"
+"    color: black;\n"
+"	border: 1px solid black;\n"
+"\n"
+"}\n"
+"\n"
+"#comboBox_gender::drop-down {\n"
+"    border: 0px;\n"
+"    color: black;\n"
+"}\n"
+"\n"
+"#comboBox_gender::down-arrow {\n"
+"    image: url(:/icon/icons/arrow-down-sign-to-navigate.png);\n"
+"    width: 13px;\n"
+"    height: 13px;\n"
+"    margin-right: 15px;\n"
+"}\n"
+"\n"
+"#comboBox_gender:on {\n"
+"    border: 4px solid #c2dbfe;\n"
+"    color: black;\n"
+"}\n"
+"\n"
+"#comboBox_gender QAbstractItemView {\n"
+"    color: black; /* Text color for the items in the dropdown list */\n"
+"    border: 1px solid gray;\n"
+"    selection-background-color: #c2dbfe; /* Optional: background color for selected item */\n"
+"    selection-color: black; /* Optional: text color for selected item */\n"
+"}\n"
+"")
+
+        self.horizontalLayout_4.addWidget(self.comboBox_gender)
+
+
+        self.gridLayout_7.addLayout(self.horizontalLayout_4, 1, 2, 1, 1)
+
+        self.horizontalSpacer_3 = QSpacerItem(198, 17, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+
+        self.gridLayout_7.addItem(self.horizontalSpacer_3, 0, 2, 1, 2)
+
+        self.splitter_2 = QSplitter(self.header_masterlist)
+        self.splitter_2.setObjectName(u"splitter_2")
+        self.splitter_2.setOrientation(Qt.Horizontal)
+        self.add_btn = QPushButton(self.splitter_2)
+        self.add_btn.setObjectName(u"add_btn")
+        self.add_btn.setMinimumSize(QSize(70, 36))
+        self.add_btn.setMaximumSize(QSize(70, 36))
+        font12 = QFont()
+        font12.setFamilies([u"Poppins"])
+        font12.setPointSize(11)
+        font12.setBold(False)
+        self.add_btn.setFont(font12)
+        self.add_btn.setStyleSheet(u"/* Normal state */\n"
+"QPushButton {\n"
+"    background-color: #28A745; /* Button background color */\n"
+"    color: #ffffff;                     /* Font color set to white */\n"
+"    padding: 5px;\n"
+"    border-radius: 3px;\n"
+"}\n"
+"\n"
+"/* Hovered state */\n"
+"QPushButton:hover {\n"
+"    background-color: #218838; /* Darker background when hovered */\n"
+"}\n"
+"\n"
+"/* Pressed state */\n"
+"QPushButton:pressed {\n"
+"    background-color: #1E7E34; /* Background color when pressed */\n"
+"}\n"
+"")
+        icon11 = QIcon()
+        icon11.addFile(u":/icon/icons/add.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.add_btn.setIcon(icon11)
+        self.splitter_2.addWidget(self.add_btn)
+        self.edit_btn = QPushButton(self.splitter_2)
+        self.edit_btn.setObjectName(u"edit_btn")
+        self.edit_btn.setMinimumSize(QSize(57, 36))
+        self.edit_btn.setMaximumSize(QSize(57, 36))
+        self.edit_btn.setFont(font12)
+        self.edit_btn.setStyleSheet(u"/* Normal state */\n"
+"QPushButton {\n"
+"    background-color: #FFA726; /* Button background color */\n"
+"    color: #ffffff;                     /* Font color set to white */\n"
+"    padding: 5px;\n"
+"    border-radius: 3px;\n"
+"}\n"
+"\n"
+"/* Hovered state */\n"
+"QPushButton:hover {\n"
+"    background-color: #FF9800; /* Darker background when hovered */\n"
+"}\n"
+"\n"
+"/* Pressed state */\n"
+"QPushButton:pressed {\n"
+"    background-color: #FB8C00; /* Background color when pressed */\n"
+"}\n"
+"")
+        icon12 = QIcon()
+        icon12.addFile(u":/icon/icons/edit.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.edit_btn.setIcon(icon12)
+        self.splitter_2.addWidget(self.edit_btn)
+        self.delete_btn = QPushButton(self.splitter_2)
+        self.delete_btn.setObjectName(u"delete_btn")
+        sizePolicy = QSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Fixed)
+        sizePolicy.setHorizontalStretch(0)
+        sizePolicy.setVerticalStretch(0)
+        sizePolicy.setHeightForWidth(self.delete_btn.sizePolicy().hasHeightForWidth())
+        self.delete_btn.setSizePolicy(sizePolicy)
+        self.delete_btn.setMinimumSize(QSize(77, 36))
+        self.delete_btn.setMaximumSize(QSize(77, 36))
+        self.delete_btn.setFont(font12)
+        self.delete_btn.setStyleSheet(u"/* Normal state */\n"
+"QPushButton {\n"
+"    background-color: #DC3545; /* Button background color */\n"
+"    color: #ffffff;                     /* Font color set to white */\n"
+"    padding: 5px;\n"
+"    border-radius: 3px;\n"
+"}\n"
+"\n"
+"/* Hovered state */\n"
+"QPushButton:hover {\n"
+"    background-color: #C82333; /* Darker background when hovered */\n"
+"}\n"
+"\n"
+"/* Pressed state */\n"
+"QPushButton:pressed {\n"
+"    background-color:#BD2130; /* Background color when pressed */\n"
+"}\n"
+"")
+        icon13 = QIcon()
+        icon13.addFile(u":/icon/icons/delete.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.delete_btn.setIcon(icon13)
+        self.splitter_2.addWidget(self.delete_btn)
+
+        self.gridLayout_7.addWidget(self.splitter_2, 1, 0, 1, 1)
+
+        self.print_btn = QPushButton(self.header_masterlist)
+        self.print_btn.setObjectName(u"print_btn")
+        self.print_btn.setMinimumSize(QSize(85, 33))
+        self.print_btn.setMaximumSize(QSize(85, 33))
+        self.print_btn.setFont(font11)
+        self.print_btn.setStyleSheet(u"/* Normal state */\n"
+"QPushButton {\n"
+"    background-color: rgb(0, 149, 223); /* Button background color */\n"
+"    color: #ffffff;            /* Font color set to white */\n"
+"    padding: 5px;\n"
+"    border-radius: 3px;\n"
+"    border: none;              /* Remove default border */\n"
+"}\n"
+"\n"
+"/* Hovered state */\n"
+"QPushButton:hover {\n"
+"    background-color: #0056b3; /* Slightly darker blue for hover effect */\n"
+"    border: none;              /* Maintain the clean look */\n"
+"}\n"
+"\n"
+"/* Pressed state */\n"
+"QPushButton:pressed {\n"
+"    background-color: #004080; /* Even darker blue for pressed effect */\n"
+"    border: none;              /* Maintain the clean look */\n"
+"}\n"
+"")
+        icon14 = QIcon()
+        icon14.addFile(u":/icon/icons/printer.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.print_btn.setIcon(icon14)
+
+        self.gridLayout_7.addWidget(self.print_btn, 0, 6, 1, 1)
+
+        self.horizontalLayout_6 = QHBoxLayout()
+        self.horizontalLayout_6.setObjectName(u"horizontalLayout_6")
+        self.label_5 = QLabel(self.header_masterlist)
+        self.label_5.setObjectName(u"label_5")
+        self.label_5.setMaximumSize(QSize(124, 36))
+        self.label_5.setFont(font3)
+
+        self.horizontalLayout_6.addWidget(self.label_5)
+
+        self.comboBox_barangay = QComboBox(self.header_masterlist)
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.addItem("")
+        self.comboBox_barangay.setObjectName(u"comboBox_barangay")
+        self.comboBox_barangay.setMinimumSize(QSize(161, 26))
+        self.comboBox_barangay.setMaximumSize(QSize(161, 27))
+        self.comboBox_barangay.setFont(font11)
+        self.comboBox_barangay.setStyleSheet(u"#comboBox_barangay {\n"
+"    border: 1px solid black;\n"
+"    color: black;\n"
+"}\n"
+"\n"
+"#comboBox_barangay::drop-down {\n"
+"    border: 0px;\n"
+"    color: black;\n"
+"}\n"
+"\n"
+"#comboBox_barangay::down-arrow {\n"
+"    image: url(:/icon/icons/arrow-down-sign-to-navigate.png);\n"
+"    width: 13px;\n"
+"    height: 13px;\n"
+"    margin-right: 15px;\n"
+"}\n"
+"\n"
+"#comboBox_barangay:on {\n"
+"    border: 4px solid #c2dbfe;\n"
+"    color: black;\n"
+"}\n"
+"\n"
+"#comboBox_barangay QAbstractItemView {\n"
+"    color: black; /* Text color for the items in the dropdown list */\n"
+"    border: 1px solid gray;\n"
+"    selection-background-color: #c2dbfe; /* Background color for selected item */\n"
+"    selection-color: black; /* Text color for selected item */\n"
+"}\n"
+"\n"
+"#comboBox_barangay QAbstractItemView QScrollBar:vertical {\n"
+"    border: none;\n"
+"    background-color: #F5F5F5;\n"
+"    width: 12px;\n"
+"    margin: 0px;\n"
+"}\n"
+"\n"
+"#comboBox_barangay QAbstractItemView QScrollBar::handle:vertical {\n"
+"    ba"
+                        "ckground-color: #C0C0C0;\n"
+"    min-height: 30px;\n"
+"    border-radius: 6px;\n"
+"}\n"
+"\n"
+"#comboBox_barangay QAbstractItemView QScrollBar::add-line:vertical,\n"
+"#comboBox_barangay QAbstractItemView QScrollBar::sub-line:vertical {\n"
+"    background: none;\n"
+"    height: 0px;\n"
+"    subcontrol-origin: margin;\n"
+"}\n"
+"\n"
+"#comboBox_barangay QAbstractItemView QScrollBar::add-page:vertical,\n"
+"#comboBox_barangay QAbstractItemView QScrollBar::sub-page:vertical {\n"
+"    background: none;\n"
+"}\n"
+"\n"
+"#comboBox_barangay QAbstractItemView QScrollBar:horizontal {\n"
+"    border: none;\n"
+"    background-color: #F5F5F5;\n"
+"    height: 12px;\n"
+"    margin: 0px;\n"
+"}\n"
+"\n"
+"#comboBox_barangay QAbstractItemView QScrollBar::handle:horizontal {\n"
+"    background-color: #C0C0C0;\n"
+"    min-width: 30px;\n"
+"    border-radius: 6px;\n"
+"}\n"
+"\n"
+"#comboBox_barangay QAbstractItemView QScrollBar::add-line:horizontal,\n"
+"#comboBox_barangay QAbstractItemView QScrollBar::sub-line:horizontal {\n"
+"    background"
+                        ": none;\n"
+"    width: 0px;\n"
+"    subcontrol-origin: margin;\n"
+"}\n"
+"\n"
+"#comboBox_barangay QAbstractItemView QScrollBar::add-page:horizontal,\n"
+"#comboBox_barangay QAbstractItemView QScrollBar::sub-page:horizontal {\n"
+"    background: none;\n"
+"}\n"
+"")
+
+        self.horizontalLayout_6.addWidget(self.comboBox_barangay)
+
+
+        self.gridLayout_7.addLayout(self.horizontalLayout_6, 1, 3, 1, 5)
+
+        self.clear_btn = QPushButton(self.header_masterlist)
+        self.clear_btn.setObjectName(u"clear_btn")
+        self.clear_btn.setMaximumSize(QSize(161, 36))
+        self.clear_btn.setFont(font12)
+        self.clear_btn.setStyleSheet(u"/* Normal state */\n"
+"QPushButton {\n"
+"    background-color: rgb(122, 122, 122); /* Button background color */\n"
+"    color: #ffffff;                      /* Font color set to white */\n"
+"    padding: 5px;\n"
+"    border-radius: 3px;\n"
+"}\n"
+"\n"
+"/* Hovered state */\n"
+"QPushButton:hover {\n"
+"    background-color: rgb(150, 150, 150); /* Lighter gray for hover */\n"
+"}\n"
+"\n"
+"/* Pressed state */\n"
+"QPushButton:pressed {\n"
+"    background-color: rgb(100, 100, 100); /* Darker gray for pressed */\n"
+"}\n"
+"")
+        icon15 = QIcon()
+        icon15.addFile(u":/icon/icons/clear.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.clear_btn.setIcon(icon15)
+
+        self.gridLayout_7.addWidget(self.clear_btn, 1, 8, 1, 1)
+
+        self.horizontalLayout_5 = QHBoxLayout()
+        self.horizontalLayout_5.setObjectName(u"horizontalLayout_5")
+        self.search_lineedit = QLineEdit(self.header_masterlist)
+        self.search_lineedit.setObjectName(u"search_lineedit")
+        self.search_lineedit.setMinimumSize(QSize(145, 29))
+        font13 = QFont()
+        font13.setFamilies([u"Poppins"])
+        font13.setPointSize(10)
+        self.search_lineedit.setFont(font13)
+        self.search_lineedit.setStyleSheet(u"")
+
+        self.horizontalLayout_5.addWidget(self.search_lineedit)
+
+        self.search_btn = QPushButton(self.header_masterlist)
+        self.search_btn.setObjectName(u"search_btn")
+        self.search_btn.setStyleSheet(u"border: none;")
+        icon16 = QIcon()
+        icon16.addFile(u":/icon/icons/search_black.png", QSize(), QIcon.Mode.Normal, QIcon.State.Off)
+        self.search_btn.setIcon(icon16)
+
+        self.horizontalLayout_5.addWidget(self.search_btn)
+
+
+        self.gridLayout_7.addLayout(self.horizontalLayout_5, 0, 7, 1, 2)
+
+        self.horizontalSpacer = QSpacerItem(120, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+
+        self.gridLayout_7.addItem(self.horizontalSpacer, 1, 1, 1, 1)
+
+        self.horizontalLayout_8 = QHBoxLayout()
+        self.horizontalLayout_8.setObjectName(u"horizontalLayout_8")
+        self.label_7 = QLabel(self.header_masterlist)
+        self.label_7.setObjectName(u"label_7")
+        font14 = QFont()
+        font14.setFamilies([u"Poppins"])
+        font14.setPointSize(16)
+        font14.setBold(True)
+        font14.setUnderline(False)
+        self.label_7.setFont(font14)
+        self.label_7.setStyleSheet(u"color: rgb(0, 170, 0);")
+
+        self.horizontalLayout_8.addWidget(self.label_7)
+
+        self.total_num = QLabel(self.header_masterlist)
+        self.total_num.setObjectName(u"total_num")
+        self.total_num.setFont(font4)
+        self.total_num.setStyleSheet(u"color: rgb(0, 170, 0);")
+
+        self.horizontalLayout_8.addWidget(self.total_num)
+
+
+        self.gridLayout_7.addLayout(self.horizontalLayout_8, 0, 4, 1, 1)
+
+        self.horizontalSpacer_4 = QSpacerItem(17, 20, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Minimum)
+
+        self.gridLayout_7.addItem(self.horizontalSpacer_4, 0, 5, 1, 1)
+
+
+        self.gridLayout.addWidget(self.header_masterlist, 0, 0, 1, 1)
+
+        self.tableWidget = QTableWidget(self.widget_4)
+        if (self.tableWidget.columnCount() < 15):
+            self.tableWidget.setColumnCount(15)
+        __qtablewidgetitem = QTableWidgetItem()
+        __qtablewidgetitem.setFont(font3);
+        self.tableWidget.setHorizontalHeaderItem(0, __qtablewidgetitem)
+        __qtablewidgetitem1 = QTableWidgetItem()
+        __qtablewidgetitem1.setFont(font3);
+        self.tableWidget.setHorizontalHeaderItem(1, __qtablewidgetitem1)
+        __qtablewidgetitem2 = QTableWidgetItem()
+        __qtablewidgetitem2.setFont(font3);
+        self.tableWidget.setHorizontalHeaderItem(2, __qtablewidgetitem2)
+        __qtablewidgetitem3 = QTableWidgetItem()
+        __qtablewidgetitem3.setFont(font3);
+        self.tableWidget.setHorizontalHeaderItem(3, __qtablewidgetitem3)
+        __qtablewidgetitem4 = QTableWidgetItem()
+        __qtablewidgetitem4.setFont(font3);
+        self.tableWidget.setHorizontalHeaderItem(4, __qtablewidgetitem4)
+        __qtablewidgetitem5 = QTableWidgetItem()
+        __qtablewidgetitem5.setFont(font3);
+        self.tableWidget.setHorizontalHeaderItem(5, __qtablewidgetitem5)
+        __qtablewidgetitem6 = QTableWidgetItem()
+        __qtablewidgetitem6.setFont(font3);
+        self.tableWidget.setHorizontalHeaderItem(6, __qtablewidgetitem6)
+        __qtablewidgetitem7 = QTableWidgetItem()
+        __qtablewidgetitem7.setFont(font3);
+        self.tableWidget.setHorizontalHeaderItem(7, __qtablewidgetitem7)
+        __qtablewidgetitem8 = QTableWidgetItem()
+        __qtablewidgetitem8.setFont(font3);
+        self.tableWidget.setHorizontalHeaderItem(8, __qtablewidgetitem8)
+        __qtablewidgetitem9 = QTableWidgetItem()
+        __qtablewidgetitem9.setFont(font3);
+        self.tableWidget.setHorizontalHeaderItem(9, __qtablewidgetitem9)
+        __qtablewidgetitem10 = QTableWidgetItem()
+        __qtablewidgetitem10.setFont(font3);
+        self.tableWidget.setHorizontalHeaderItem(10, __qtablewidgetitem10)
+        __qtablewidgetitem11 = QTableWidgetItem()
+        __qtablewidgetitem11.setFont(font3);
+        self.tableWidget.setHorizontalHeaderItem(11, __qtablewidgetitem11)
+        __qtablewidgetitem12 = QTableWidgetItem()
+        __qtablewidgetitem12.setFont(font3);
+        self.tableWidget.setHorizontalHeaderItem(12, __qtablewidgetitem12)
+        __qtablewidgetitem13 = QTableWidgetItem()
+        __qtablewidgetitem13.setFont(font3);
+        self.tableWidget.setHorizontalHeaderItem(13, __qtablewidgetitem13)
+        __qtablewidgetitem14 = QTableWidgetItem()
+        __qtablewidgetitem14.setFont(font3);
+        self.tableWidget.setHorizontalHeaderItem(14, __qtablewidgetitem14)
+        if (self.tableWidget.rowCount() < 18):
+            self.tableWidget.setRowCount(18)
+        __qtablewidgetitem15 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(0, __qtablewidgetitem15)
+        __qtablewidgetitem16 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(1, __qtablewidgetitem16)
+        __qtablewidgetitem17 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(2, __qtablewidgetitem17)
+        __qtablewidgetitem18 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(3, __qtablewidgetitem18)
+        __qtablewidgetitem19 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(4, __qtablewidgetitem19)
+        __qtablewidgetitem20 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(5, __qtablewidgetitem20)
+        __qtablewidgetitem21 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(6, __qtablewidgetitem21)
+        __qtablewidgetitem22 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(7, __qtablewidgetitem22)
+        __qtablewidgetitem23 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(8, __qtablewidgetitem23)
+        __qtablewidgetitem24 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(9, __qtablewidgetitem24)
+        __qtablewidgetitem25 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(10, __qtablewidgetitem25)
+        __qtablewidgetitem26 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(11, __qtablewidgetitem26)
+        __qtablewidgetitem27 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(12, __qtablewidgetitem27)
+        __qtablewidgetitem28 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(13, __qtablewidgetitem28)
+        __qtablewidgetitem29 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(14, __qtablewidgetitem29)
+        __qtablewidgetitem30 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(15, __qtablewidgetitem30)
+        __qtablewidgetitem31 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(16, __qtablewidgetitem31)
+        __qtablewidgetitem32 = QTableWidgetItem()
+        self.tableWidget.setVerticalHeaderItem(17, __qtablewidgetitem32)
+        self.tableWidget.setObjectName(u"tableWidget")
+        font15 = QFont()
+        font15.setFamilies([u"Arial"])
+        font15.setPointSize(11)
+        self.tableWidget.setFont(font15)
+        self.tableWidget.viewport().setProperty("cursor", QCursor(Qt.CursorShape.ArrowCursor))
+        self.tableWidget.setStyleSheet(u"QTableWidget {\n"
+"    color: black;\n"
+"	text-align: center;\n"
+"}\n"
+"\n"
+"QHeaderView::section {\n"
+"    background-color:  #7dc7f0;\n"
+"    color: black;\n"
+"    padding: 5px;\n"
+"}\n"
+"\n"
+"QTableWidget {\n"
+"    alternate-background-color: rgb(238, 252, 255);\n"
+"}\n"
+"\n"
+"QTableWidget QScrollBar:vertical {\n"
+"    border: none;\n"
+"    background-color: #F5F5F5;\n"
+"    width: 12px;\n"
+"    margin: 0px;\n"
+"}\n"
+"\n"
+"QTableWidget QScrollBar::handle:vertical {\n"
+"    background-color: #C0C0C0;\n"
+"    min-height: 30px;\n"
+"    border-radius: 6px;\n"
+"}\n"
+"\n"
+"QTableWidget QScrollBar::add-line:vertical, \n"
+"QTableWidget QScrollBar::sub-line:vertical {\n"
+"    background: none;\n"
+"    height: 0px;\n"
+"    subcontrol-origin: margin;\n"
+"}\n"
+"\n"
+"QTableWidget QScrollBar::add-page:vertical, \n"
+"QTableWidget QScrollBar::sub-page:vertical {\n"
+"    background: none;\n"
+"}\n"
+"\n"
+"QTableWidget QScrollBar:horizontal {\n"
+"    border: none;\n"
+"    background-color: #F5F5F5;\n"
+"    height: 12px;\n"
+"  "
+                        "  margin: 0px;\n"
+"}\n"
+"\n"
+"QTableWidget QScrollBar::handle:horizontal {\n"
+"    background-color: #C0C0C0;\n"
+"    min-width: 30px;\n"
+"    border-radius: 6px;\n"
+"}\n"
+"\n"
+"QTableWidget QScrollBar::add-line:horizontal, \n"
+"QTableWidget QScrollBar::sub-line:horizontal {\n"
+"    background: none;\n"
+"    width: 0px;\n"
+"    subcontrol-origin: margin;\n"
+"}\n"
+"\n"
+"QTableWidget QScrollBar::add-page:horizontal, \n"
+"QTableWidget QScrollBar::sub-page:horizontal {\n"
+"    background: none;\n"
+"}\n"
+"\n"
+"QTableWidget::item:selected {\n"
+"    background-color: #E3F2FD;  /* Light BLUE color for selected items */\n"
+"    color: black;  /* Ensure text color is readable against the light green background */\n"
+"}\n"
+"\n"
+"QTableWidget::item:selected:!selected:focus {\n"
+"    background-color: #E3F2FD;  /* Keep the light BLUE color when focus is not on selected items */\n"
+"}\n"
+"")
+        self.tableWidget.setEditTriggers(QAbstractItemView.DoubleClicked)
+        self.tableWidget.setAlternatingRowColors(False)
+        self.tableWidget.setSelectionBehavior(QAbstractItemView.SelectRows)
+        self.tableWidget.setGridStyle(Qt.SolidLine)
+        self.tableWidget.setSortingEnabled(True)
+        self.tableWidget.horizontalHeader().setCascadingSectionResizes(False)
+        self.tableWidget.horizontalHeader().setProperty("showSortIndicator", True)
+
+        self.gridLayout.addWidget(self.tableWidget, 1, 0, 1, 1)
+
+
+        self.gridLayout_8.addWidget(self.widget_4, 1, 0, 1, 1)
+
+
+        self.gridLayout_3.addWidget(self.widget_3, 1, 0, 1, 1)
+
+        self.horizontal_line = QFrame(self.record_frame)
+        self.horizontal_line.setObjectName(u"horizontal_line")
+        self.horizontal_line.setStyleSheet(u"")
+        self.horizontal_line.setFrameShape(QFrame.Shape.HLine)
+        self.horizontal_line.setFrameShadow(QFrame.Shadow.Sunken)
+
+        self.gridLayout_3.addWidget(self.horizontal_line, 0, 0, 1, 1)
+
+        self.stackedWidget.addWidget(self.record_frame)
+        self.settings_frame = QWidget()
+        self.settings_frame.setObjectName(u"settings_frame")
+        self.settings_frame.setStyleSheet(u"color:black;")
+        self.gridLayout_5 = QGridLayout(self.settings_frame)
+        self.gridLayout_5.setObjectName(u"gridLayout_5")
+        self.widget_6 = QWidget(self.settings_frame)
+        self.widget_6.setObjectName(u"widget_6")
+        self.gridLayout_12 = QGridLayout(self.widget_6)
+        self.gridLayout_12.setObjectName(u"gridLayout_12")
+        self.widget_7 = QWidget(self.widget_6)
+        self.widget_7.setObjectName(u"widget_7")
+        self.gridLayout_10 = QGridLayout(self.widget_7)
+        self.gridLayout_10.setSpacing(0)
+        self.gridLayout_10.setObjectName(u"gridLayout_10")
+        self.gridLayout_10.setContentsMargins(0, 9, 0, 0)
+        self.header_masterlist_2 = QWidget(self.widget_7)
+        self.header_masterlist_2.setObjectName(u"header_masterlist_2")
+        self.header_masterlist_2.setStyleSheet(u"color: rgb(0, 0, 0);")
+        self.gridLayout_11 = QGridLayout(self.header_masterlist_2)
+        self.gridLayout_11.setObjectName(u"gridLayout_11")
+        self.horizontalLayout_15 = QHBoxLayout()
+        self.horizontalLayout_15.setObjectName(u"horizontalLayout_15")
+        self.search_lineedit_3 = QLineEdit(self.header_masterlist_2)
+        self.search_lineedit_3.setObjectName(u"search_lineedit_3")
+        self.search_lineedit_3.setMinimumSize(QSize(145, 29))
+        self.search_lineedit_3.setFont(font13)
+        self.search_lineedit_3.setStyleSheet(u"")
+
+        self.horizontalLayout_15.addWidget(self.search_lineedit_3)
+
+        self.search_btn_3 = QPushButton(self.header_masterlist_2)
+        self.search_btn_3.setObjectName(u"search_btn_3")
+        self.search_btn_3.setStyleSheet(u"border: none;")
+        self.search_btn_3.setIcon(icon16)
+
+        self.horizontalLayout_15.addWidget(self.search_btn_3)
+
+
+        self.gridLayout_11.addLayout(self.horizontalLayout_15, 0, 6, 1, 2)
+
+        self.splitter_4 = QSplitter(self.header_masterlist_2)
+        self.splitter_4.setObjectName(u"splitter_4")
+        self.splitter_4.setOrientation(Qt.Horizontal)
+
+        self.gridLayout_11.addWidget(self.splitter_4, 1, 0, 1, 1)
+
+        self.horizontalLayout_13 = QHBoxLayout()
+        self.horizontalLayout_13.setObjectName(u"horizontalLayout_13")
+
+        self.gridLayout_11.addLayout(self.horizontalLayout_13, 1, 2, 1, 1)
+
+        self.print_btn_3 = QPushButton(self.header_masterlist_2)
+        self.print_btn_3.setObjectName(u"print_btn_3")
+        self.print_btn_3.setMinimumSize(QSize(85, 33))
+        self.print_btn_3.setMaximumSize(QSize(85, 33))
+        self.print_btn_3.setFont(font11)
+        self.print_btn_3.setStyleSheet(u"/* Normal state */\n"
+"QPushButton {\n"
+"    background-color: rgb(0, 149, 223); /* Button background color */\n"
+"    color: #ffffff;            /* Font color set to white */\n"
+"    padding: 5px;\n"
+"    border-radius: 3px;\n"
+"    border: none;              /* Remove default border */\n"
+"}\n"
+"\n"
+"/* Hovered state */\n"
+"QPushButton:hover {\n"
+"    background-color: #0056b3; /* Slightly darker blue for hover effect */\n"
+"    border: none;              /* Maintain the clean look */\n"
+"}\n"
+"\n"
+"/* Pressed state */\n"
+"QPushButton:pressed {\n"
+"    background-color: #004080; /* Even darker blue for pressed effect */\n"
+"    border: none;              /* Maintain the clean look */\n"
+"}\n"
+"")
+        self.print_btn_3.setIcon(icon14)
+
+        self.gridLayout_11.addWidget(self.print_btn_3, 0, 5, 1, 1)
+
+        self.label_15 = QLabel(self.header_masterlist_2)
+        self.label_15.setObjectName(u"label_15")
+        self.label_15.setFont(font4)
+        self.label_15.setStyleSheet(u"color: black;")
+
+        self.gridLayout_11.addWidget(self.label_15, 0, 0, 1, 2)
+
+        self.horizontalLayout_16 = QHBoxLayout()
+        self.horizontalLayout_16.setObjectName(u"horizontalLayout_16")
+
+        self.gridLayout_11.addLayout(self.horizontalLayout_16, 0, 3, 1, 1)
+
+        self.horizontalSpacer_10 = QSpacerItem(17, 20, QSizePolicy.Policy.Minimum, QSizePolicy.Policy.Minimum)
+
+        self.gridLayout_11.addItem(self.horizontalSpacer_10, 0, 4, 1, 1)
+
+        self.horizontalSpacer_9 = QSpacerItem(120, 20, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
+
+        self.gridLayout_11.addItem(self.horizontalSpacer_9, 1, 1, 1, 1)
+
+
+        self.gridLayout_10.addWidget(self.header_masterlist_2, 0, 0, 1, 1)
+
+        self.tableWidget_2 = QTableWidget(self.widget_7)
+        if (self.tableWidget_2.columnCount() < 4):
+            self.tableWidget_2.setColumnCount(4)
+        __qtablewidgetitem33 = QTableWidgetItem()
+        __qtablewidgetitem33.setFont(font3);
+        self.tableWidget_2.setHorizontalHeaderItem(0, __qtablewidgetitem33)
+        __qtablewidgetitem34 = QTableWidgetItem()
+        __qtablewidgetitem34.setFont(font3);
+        self.tableWidget_2.setHorizontalHeaderItem(1, __qtablewidgetitem34)
+        __qtablewidgetitem35 = QTableWidgetItem()
+        __qtablewidgetitem35.setFont(font3);
+        self.tableWidget_2.setHorizontalHeaderItem(2, __qtablewidgetitem35)
+        __qtablewidgetitem36 = QTableWidgetItem()
+        __qtablewidgetitem36.setFont(font3);
+        self.tableWidget_2.setHorizontalHeaderItem(3, __qtablewidgetitem36)
+        if (self.tableWidget_2.rowCount() < 18):
+            self.tableWidget_2.setRowCount(18)
+        __qtablewidgetitem37 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(0, __qtablewidgetitem37)
+        __qtablewidgetitem38 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(1, __qtablewidgetitem38)
+        __qtablewidgetitem39 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(2, __qtablewidgetitem39)
+        __qtablewidgetitem40 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(3, __qtablewidgetitem40)
+        __qtablewidgetitem41 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(4, __qtablewidgetitem41)
+        __qtablewidgetitem42 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(5, __qtablewidgetitem42)
+        __qtablewidgetitem43 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(6, __qtablewidgetitem43)
+        __qtablewidgetitem44 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(7, __qtablewidgetitem44)
+        __qtablewidgetitem45 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(8, __qtablewidgetitem45)
+        __qtablewidgetitem46 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(9, __qtablewidgetitem46)
+        __qtablewidgetitem47 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(10, __qtablewidgetitem47)
+        __qtablewidgetitem48 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(11, __qtablewidgetitem48)
+        __qtablewidgetitem49 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(12, __qtablewidgetitem49)
+        __qtablewidgetitem50 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(13, __qtablewidgetitem50)
+        __qtablewidgetitem51 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(14, __qtablewidgetitem51)
+        __qtablewidgetitem52 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(15, __qtablewidgetitem52)
+        __qtablewidgetitem53 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(16, __qtablewidgetitem53)
+        __qtablewidgetitem54 = QTableWidgetItem()
+        self.tableWidget_2.setVerticalHeaderItem(17, __qtablewidgetitem54)
+        __qtablewidgetitem55 = QTableWidgetItem()
+        self.tableWidget_2.setItem(0, 0, __qtablewidgetitem55)
+        __qtablewidgetitem56 = QTableWidgetItem()
+        self.tableWidget_2.setItem(0, 1, __qtablewidgetitem56)
+        __qtablewidgetitem57 = QTableWidgetItem()
+        self.tableWidget_2.setItem(1, 0, __qtablewidgetitem57)
+        self.tableWidget_2.setObjectName(u"tableWidget_2")
+        self.tableWidget_2.setEnabled(True)
+        sizePolicy1 = QSizePolicy(QSizePolicy.Policy.Fixed, QSizePolicy.Policy.Expanding)
+        sizePolicy1.setHorizontalStretch(0)
+        sizePolicy1.setVerticalStretch(0)
+        sizePolicy1.setHeightForWidth(self.tableWidget_2.sizePolicy().hasHeightForWidth())
+        self.tableWidget_2.setSizePolicy(sizePolicy1)
+        self.tableWidget_2.setMinimumSize(QSize(445, 600))
+        self.tableWidget_2.setFont(font15)
+        self.tableWidget_2.viewport().setProperty("cursor", QCursor(Qt.CursorShape.ArrowCursor))
+        self.tableWidget_2.setStyleSheet(u"QTableWidget {\n"
+"    color: black;\n"
+"	text-align: center;\n"
+"}\n"
+"\n"
+"QHeaderView::section {\n"
+"    background-color:  #7dc7f0;\n"
+"    color: black;\n"
+"    padding: 5px;\n"
+"}\n"
+"\n"
+"QTableWidget {\n"
+"    alternate-background-color: rgb(238, 252, 255);\n"
+"}\n"
+"\n"
+"QTableWidget QScrollBar:vertical {\n"
+"    border: none;\n"
+"    background-color: #F5F5F5;\n"
+"    width: 12px;\n"
+"    margin: 0px;\n"
+"}\n"
+"\n"
+"QTableWidget QScrollBar::handle:vertical {\n"
+"    background-color: #C0C0C0;\n"
+"    min-height: 30px;\n"
+"    border-radius: 6px;\n"
+"}\n"
+"\n"
+"QTableWidget QScrollBar::add-line:vertical, \n"
+"QTableWidget QScrollBar::sub-line:vertical {\n"
+"    background: none;\n"
+"    height: 0px;\n"
+"    subcontrol-origin: margin;\n"
+"}\n"
+"\n"
+"QTableWidget QScrollBar::add-page:vertical, \n"
+"QTableWidget QScrollBar::sub-page:vertical {\n"
+"    background: none;\n"
+"}\n"
+"\n"
+"QTableWidget QScrollBar:horizontal {\n"
+"    border: none;\n"
+"    background-color: #F5F5F5;\n"
+"    height: 12px;\n"
+"  "
+                        "  margin: 0px;\n"
+"}\n"
+"\n"
+"QTableWidget QScrollBar::handle:horizontal {\n"
+"    background-color: #C0C0C0;\n"
+"    min-width: 30px;\n"
+"    border-radius: 6px;\n"
+"}\n"
+"\n"
+"QTableWidget QScrollBar::add-line:horizontal, \n"
+"QTableWidget QScrollBar::sub-line:horizontal {\n"
+"    background: none;\n"
+"    width: 0px;\n"
+"    subcontrol-origin: margin;\n"
+"}\n"
+"\n"
+"QTableWidget QScrollBar::add-page:horizontal, \n"
+"QTableWidget QScrollBar::sub-page:horizontal {\n"
+"    background: none;\n"
+"}\n"
+"\n"
+"QTableWidget::item:selected {\n"
+"    background-color: #E3F2FD;  /* Light BLUE color for selected items */\n"
+"    color: black;  /* Ensure text color is readable against the light green background */\n"
+"}\n"
+"\n"
+"QTableWidget::item:selected:!selected:focus {\n"
+"    background-color: #E3F2FD;  /* Keep the light BLUE color when focus is not on selected items */\n"
+"}\n"
+"")
+        self.tableWidget_2.setEditTriggers(QAbstractItemView.DoubleClicked)
+        self.tableWidget_2.setAlternatingRowColors(False)
+        self.tableWidget_2.setSelectionBehavior(QAbstractItemView.SelectRows)
+        self.tableWidget_2.setGridStyle(Qt.SolidLine)
+        self.tableWidget_2.setSortingEnabled(True)
+        self.tableWidget_2.horizontalHeader().setCascadingSectionResizes(False)
+        self.tableWidget_2.horizontalHeader().setProperty("showSortIndicator", True)
+
+        self.gridLayout_10.addWidget(self.tableWidget_2, 1, 0, 1, 1)
+
+
+        self.gridLayout_12.addWidget(self.widget_7, 0, 0, 1, 1)
+
+
+        self.gridLayout_5.addWidget(self.widget_6, 0, 0, 1, 1)
+
+        self.stackedWidget.addWidget(self.settings_frame)
+
+        self.verticalLayout_5.addWidget(self.stackedWidget)
+
+
+        self.horizontalLayout_7.addWidget(self.rightside_widget_holder)
+
+        MainWindow.setCentralWidget(self.centralwidget)
+
+        self.retranslateUi(MainWindow)
+        self.collapse_btn.toggled.connect(self.icon_only_widget.setVisible)
+        self.collapse_btn.toggled.connect(self.full_menu_widget.setHidden)
+        self.dashboard_btn_1.toggled.connect(self.dashboard_btn_2.setChecked)
+        self.records_btn_1.toggled.connect(self.records_btn_2.setChecked)
+        self.settings_btn_1.toggled.connect(self.settings_btn_2.setChecked)
+        self.logout_btn_1.toggled.connect(self.logout_btn_2.setChecked)
+        self.dashboard_btn_2.toggled.connect(self.dashboard_btn_1.setChecked)
+        self.records_btn_2.toggled.connect(self.records_btn_1.setChecked)
+        self.settings_btn_2.toggled.connect(self.settings_btn_1.setChecked)
+        self.logout_btn_2.toggled.connect(self.logout_btn_1.setChecked)
+
+        self.records_btn_2.setDefault(False)
+        self.stackedWidget.setCurrentIndex(2)
+
+
+        QMetaObject.connectSlotsByName(MainWindow)
+    # setupUi
+
+    def retranslateUi(self, MainWindow):
+        MainWindow.setWindowTitle(QCoreApplication.translate("MainWindow", u"Senior Citizen Portal", None))
+        self.logo1.setText("")
+        self.dashboard_btn_1.setText("")
+        self.records_btn_1.setText("")
+        self.settings_btn_1.setText("")
+        self.logout_btn_1.setText("")
+        self.logo_2.setText("")
+        self.lgu_boac.setText(QCoreApplication.translate("MainWindow", u"LGU BOAC", None))
+        self.senior_citizen_portal.setText(QCoreApplication.translate("MainWindow", u"Senior Citizen Portal", None))
+        self.dashboard_btn_2.setText(QCoreApplication.translate("MainWindow", u"  Dashboard", None))
+        self.records_btn_2.setText(QCoreApplication.translate("MainWindow", u"  Records", None))
+        self.settings_btn_2.setText(QCoreApplication.translate("MainWindow", u"  Settings", None))
+        self.logout_btn_2.setText(QCoreApplication.translate("MainWindow", u"Logout", None))
+        self.profile_btn.setText("")
+        self.username_label.setText(QCoreApplication.translate("MainWindow", u"Hello, Admin!", None))
+        self.collapse_btn.setText("")
+        self.date_label.setText(QCoreApplication.translate("MainWindow", u"<date>", None))
+        self.time_label.setText(QCoreApplication.translate("MainWindow", u"<time>", None))
+#if QT_CONFIG(whatsthis)
+        self.pushButton_3.setWhatsThis(QCoreApplication.translate("MainWindow", u"<html><head/><body><p><br/></p></body></html>", None))
+#endif // QT_CONFIG(whatsthis)
+        self.pushButton_3.setText("")
+        self.total.setText(QCoreApplication.translate("MainWindow", u"8888", None))
+        self.total_senior_label.setText(QCoreApplication.translate("MainWindow", u"Total", None))
+        self.label_14.setText(QCoreApplication.translate("MainWindow", u"Total Senior Citizens", None))
+        self.total_male.setText(QCoreApplication.translate("MainWindow", u"8888", None))
+#if QT_CONFIG(whatsthis)
+        self.pushButton.setWhatsThis(QCoreApplication.translate("MainWindow", u"<html><head/><body><p><br/></p></body></html>", None))
+#endif // QT_CONFIG(whatsthis)
+        self.pushButton.setText("")
+        self.male_label.setText(QCoreApplication.translate("MainWindow", u"Male", None))
+        self.total_female.setText(QCoreApplication.translate("MainWindow", u"8888", None))
+#if QT_CONFIG(whatsthis)
+        self.pushButton_2.setWhatsThis(QCoreApplication.translate("MainWindow", u"<html><head/><body><p><br/></p></body></html>", None))
+#endif // QT_CONFIG(whatsthis)
+        self.pushButton_2.setText("")
+        self.female_label.setText(QCoreApplication.translate("MainWindow", u"Female", None))
+#if QT_CONFIG(whatsthis)
+        self.pushButton_7.setWhatsThis(QCoreApplication.translate("MainWindow", u"<html><head/><body><p><br/></p></body></html>", None))
+#endif // QT_CONFIG(whatsthis)
+        self.pushButton_7.setText("")
+        self.sum_label_3.setText(QCoreApplication.translate("MainWindow", u"Summary of Male", None))
+        self.sum_label_4.setText(QCoreApplication.translate("MainWindow", u"and Female", None))
+        self.sum_label_5.setText(QCoreApplication.translate("MainWindow", u"Per Age", None))
+        self.female_label_3.setText(QCoreApplication.translate("MainWindow", u"BIRTHDAY NOTICE", None))
+        self.label_8.setText("")
+        self.label_9.setText("")
+        self.name_birthday.setText(QCoreApplication.translate("MainWindow", u"Blessious Joseph T. Landoy", None))
+        self.date_birthday.setText(QCoreApplication.translate("MainWindow", u"1999-10-19", None))
+        self.label_10.setText("")
+        self.label_3.setText(QCoreApplication.translate("MainWindow", u"Senior Citizen Masterlist", None))
+        self.label_4.setText(QCoreApplication.translate("MainWindow", u"Select Gender", None))
+        self.comboBox_gender.setItemText(0, "")
+        self.comboBox_gender.setItemText(1, QCoreApplication.translate("MainWindow", u"Male", None))
+        self.comboBox_gender.setItemText(2, QCoreApplication.translate("MainWindow", u"Female", None))
+
+        self.add_btn.setText(QCoreApplication.translate("MainWindow", u"Add", None))
+        self.edit_btn.setText(QCoreApplication.translate("MainWindow", u"Edit", None))
+        self.delete_btn.setText(QCoreApplication.translate("MainWindow", u"Delete", None))
+        self.print_btn.setText(QCoreApplication.translate("MainWindow", u"Print", None))
+        self.label_5.setText(QCoreApplication.translate("MainWindow", u"Select Barangay", None))
+        self.comboBox_barangay.setItemText(0, "")
+        self.comboBox_barangay.setItemText(1, QCoreApplication.translate("MainWindow", u"Agot", None))
+        self.comboBox_barangay.setItemText(2, QCoreApplication.translate("MainWindow", u"Agumaymayan", None))
+        self.comboBox_barangay.setItemText(3, QCoreApplication.translate("MainWindow", u"Amoingon", None))
+        self.comboBox_barangay.setItemText(4, QCoreApplication.translate("MainWindow", u"Apitong", None))
+        self.comboBox_barangay.setItemText(5, QCoreApplication.translate("MainWindow", u"Balagasan", None))
+        self.comboBox_barangay.setItemText(6, QCoreApplication.translate("MainWindow", u"Balaring", None))
+        self.comboBox_barangay.setItemText(7, QCoreApplication.translate("MainWindow", u"Balimbing", None))
+        self.comboBox_barangay.setItemText(8, QCoreApplication.translate("MainWindow", u"Balogo", None))
+        self.comboBox_barangay.setItemText(9, QCoreApplication.translate("MainWindow", u"Bamban", None))
+        self.comboBox_barangay.setItemText(10, QCoreApplication.translate("MainWindow", u"Bangbangalon", None))
+        self.comboBox_barangay.setItemText(11, QCoreApplication.translate("MainWindow", u"Bantad", None))
+        self.comboBox_barangay.setItemText(12, QCoreApplication.translate("MainWindow", u"Bantay", None))
+        self.comboBox_barangay.setItemText(13, QCoreApplication.translate("MainWindow", u"Bayuti", None))
+        self.comboBox_barangay.setItemText(14, QCoreApplication.translate("MainWindow", u"Binunga", None))
+        self.comboBox_barangay.setItemText(15, QCoreApplication.translate("MainWindow", u"Boi", None))
+        self.comboBox_barangay.setItemText(16, QCoreApplication.translate("MainWindow", u"Boton", None))
+        self.comboBox_barangay.setItemText(17, QCoreApplication.translate("MainWindow", u"Buliasnin", None))
+        self.comboBox_barangay.setItemText(18, QCoreApplication.translate("MainWindow", u"Bunganay", None))
+        self.comboBox_barangay.setItemText(19, QCoreApplication.translate("MainWindow", u"Caganhao", None))
+        self.comboBox_barangay.setItemText(20, QCoreApplication.translate("MainWindow", u"Canat", None))
+        self.comboBox_barangay.setItemText(21, QCoreApplication.translate("MainWindow", u"Catubugan", None))
+        self.comboBox_barangay.setItemText(22, QCoreApplication.translate("MainWindow", u"Cawit", None))
+        self.comboBox_barangay.setItemText(23, QCoreApplication.translate("MainWindow", u"Daig", None))
+        self.comboBox_barangay.setItemText(24, QCoreApplication.translate("MainWindow", u"Daypay", None))
+        self.comboBox_barangay.setItemText(25, QCoreApplication.translate("MainWindow", u"Duyay", None))
+        self.comboBox_barangay.setItemText(26, QCoreApplication.translate("MainWindow", u"Hinapulan", None))
+        self.comboBox_barangay.setItemText(27, QCoreApplication.translate("MainWindow", u"Ihatub", None))
+        self.comboBox_barangay.setItemText(28, QCoreApplication.translate("MainWindow", u"Isok ", None))
+        self.comboBox_barangay.setItemText(29, QCoreApplication.translate("MainWindow", u"Isok II Poblacion", None))
+        self.comboBox_barangay.setItemText(30, QCoreApplication.translate("MainWindow", u"Laylay", None))
+        self.comboBox_barangay.setItemText(31, QCoreApplication.translate("MainWindow", u"Lupac", None))
+        self.comboBox_barangay.setItemText(32, QCoreApplication.translate("MainWindow", u"Mahinhin", None))
+        self.comboBox_barangay.setItemText(33, QCoreApplication.translate("MainWindow", u"Mainit", None))
+        self.comboBox_barangay.setItemText(34, QCoreApplication.translate("MainWindow", u"Malbog", None))
+        self.comboBox_barangay.setItemText(35, QCoreApplication.translate("MainWindow", u"Maligaya", None))
+        self.comboBox_barangay.setItemText(36, QCoreApplication.translate("MainWindow", u"Malusak", None))
+        self.comboBox_barangay.setItemText(37, QCoreApplication.translate("MainWindow", u"Mansiwat", None))
+        self.comboBox_barangay.setItemText(38, QCoreApplication.translate("MainWindow", u"Mataas na Bayan", None))
+        self.comboBox_barangay.setItemText(39, QCoreApplication.translate("MainWindow", u"Maybo", None))
+        self.comboBox_barangay.setItemText(40, QCoreApplication.translate("MainWindow", u"Mercado", None))
+        self.comboBox_barangay.setItemText(41, QCoreApplication.translate("MainWindow", u"Murallon", None))
+        self.comboBox_barangay.setItemText(42, QCoreApplication.translate("MainWindow", u"Ogbac", None))
+        self.comboBox_barangay.setItemText(43, QCoreApplication.translate("MainWindow", u"Pawa", None))
+        self.comboBox_barangay.setItemText(44, QCoreApplication.translate("MainWindow", u"Pili", None))
+        self.comboBox_barangay.setItemText(45, QCoreApplication.translate("MainWindow", u"Poctoy", None))
+        self.comboBox_barangay.setItemText(46, QCoreApplication.translate("MainWindow", u"Poras", None))
+        self.comboBox_barangay.setItemText(47, QCoreApplication.translate("MainWindow", u"Puting Buhangin", None))
+        self.comboBox_barangay.setItemText(48, QCoreApplication.translate("MainWindow", u"Puyog", None))
+        self.comboBox_barangay.setItemText(49, QCoreApplication.translate("MainWindow", u"Sabong", None))
+        self.comboBox_barangay.setItemText(50, QCoreApplication.translate("MainWindow", u"San Miguel", None))
+        self.comboBox_barangay.setItemText(51, QCoreApplication.translate("MainWindow", u"Santol", None))
+        self.comboBox_barangay.setItemText(52, QCoreApplication.translate("MainWindow", u"Sawi", None))
+        self.comboBox_barangay.setItemText(53, QCoreApplication.translate("MainWindow", u"Tabi", None))
+        self.comboBox_barangay.setItemText(54, QCoreApplication.translate("MainWindow", u"Tabigue", None))
+        self.comboBox_barangay.setItemText(55, QCoreApplication.translate("MainWindow", u"Tagwak", None))
+        self.comboBox_barangay.setItemText(56, QCoreApplication.translate("MainWindow", u"Tambunan", None))
+        self.comboBox_barangay.setItemText(57, QCoreApplication.translate("MainWindow", u"Tampus", None))
+        self.comboBox_barangay.setItemText(58, QCoreApplication.translate("MainWindow", u"Tanza", None))
+        self.comboBox_barangay.setItemText(59, QCoreApplication.translate("MainWindow", u"Tugos", None))
+        self.comboBox_barangay.setItemText(60, QCoreApplication.translate("MainWindow", u"Tumagabok", None))
+        self.comboBox_barangay.setItemText(61, QCoreApplication.translate("MainWindow", u"Tumapon", None))
+
+        self.clear_btn.setText(QCoreApplication.translate("MainWindow", u"Clear Filter", None))
+        self.search_lineedit.setPlaceholderText(QCoreApplication.translate("MainWindow", u"Search here...", None))
+        self.search_btn.setText("")
+        self.label_7.setText(QCoreApplication.translate("MainWindow", u"Total:", None))
+        self.total_num.setText(QCoreApplication.translate("MainWindow", u"345", None))
+        ___qtablewidgetitem = self.tableWidget.horizontalHeaderItem(0)
+        ___qtablewidgetitem.setText(QCoreApplication.translate("MainWindow", u"Senior No.", None));
+        ___qtablewidgetitem1 = self.tableWidget.horizontalHeaderItem(1)
+        ___qtablewidgetitem1.setText(QCoreApplication.translate("MainWindow", u"ID No.", None));
+        ___qtablewidgetitem2 = self.tableWidget.horizontalHeaderItem(2)
+        ___qtablewidgetitem2.setText(QCoreApplication.translate("MainWindow", u"First Name", None));
+        ___qtablewidgetitem3 = self.tableWidget.horizontalHeaderItem(3)
+        ___qtablewidgetitem3.setText(QCoreApplication.translate("MainWindow", u"Last Name", None));
+        ___qtablewidgetitem4 = self.tableWidget.horizontalHeaderItem(4)
+        ___qtablewidgetitem4.setText(QCoreApplication.translate("MainWindow", u"Suffix", None));
+        ___qtablewidgetitem5 = self.tableWidget.horizontalHeaderItem(5)
+        ___qtablewidgetitem5.setText(QCoreApplication.translate("MainWindow", u"Middle Name", None));
+        ___qtablewidgetitem6 = self.tableWidget.horizontalHeaderItem(6)
+        ___qtablewidgetitem6.setText(QCoreApplication.translate("MainWindow", u"Gender", None));
+        ___qtablewidgetitem7 = self.tableWidget.horizontalHeaderItem(7)
+        ___qtablewidgetitem7.setText(QCoreApplication.translate("MainWindow", u"Address", None));
+        ___qtablewidgetitem8 = self.tableWidget.horizontalHeaderItem(8)
+        ___qtablewidgetitem8.setText(QCoreApplication.translate("MainWindow", u"Birthday", None));
+        ___qtablewidgetitem9 = self.tableWidget.horizontalHeaderItem(9)
+        ___qtablewidgetitem9.setText(QCoreApplication.translate("MainWindow", u"Age", None));
+        ___qtablewidgetitem10 = self.tableWidget.horizontalHeaderItem(10)
+        ___qtablewidgetitem10.setText(QCoreApplication.translate("MainWindow", u"Status", None));
+        ___qtablewidgetitem11 = self.tableWidget.horizontalHeaderItem(11)
+        ___qtablewidgetitem11.setText(QCoreApplication.translate("MainWindow", u"GSIS", None));
+        ___qtablewidgetitem12 = self.tableWidget.horizontalHeaderItem(12)
+        ___qtablewidgetitem12.setText(QCoreApplication.translate("MainWindow", u"SSS", None));
+        ___qtablewidgetitem13 = self.tableWidget.horizontalHeaderItem(13)
+        ___qtablewidgetitem13.setText(QCoreApplication.translate("MainWindow", u"Social Pension", None));
+        ___qtablewidgetitem14 = self.tableWidget.horizontalHeaderItem(14)
+        ___qtablewidgetitem14.setText(QCoreApplication.translate("MainWindow", u"Indigent", None));
+        self.search_lineedit_3.setPlaceholderText(QCoreApplication.translate("MainWindow", u"Search here...", None))
+        self.search_btn_3.setText("")
+        self.print_btn_3.setText(QCoreApplication.translate("MainWindow", u"Print", None))
+        self.label_15.setText(QCoreApplication.translate("MainWindow", u"Summary of Masterlist", None))
+        ___qtablewidgetitem15 = self.tableWidget_2.horizontalHeaderItem(0)
+        ___qtablewidgetitem15.setText(QCoreApplication.translate("MainWindow", u"Barangay", None));
+        ___qtablewidgetitem16 = self.tableWidget_2.horizontalHeaderItem(1)
+        ___qtablewidgetitem16.setText(QCoreApplication.translate("MainWindow", u"Male", None));
+        ___qtablewidgetitem17 = self.tableWidget_2.horizontalHeaderItem(2)
+        ___qtablewidgetitem17.setText(QCoreApplication.translate("MainWindow", u"Female", None));
+        ___qtablewidgetitem18 = self.tableWidget_2.horizontalHeaderItem(3)
+        ___qtablewidgetitem18.setText(QCoreApplication.translate("MainWindow", u"Total", None));
+
+        __sortingEnabled = self.tableWidget_2.isSortingEnabled()
+        self.tableWidget_2.setSortingEnabled(False)
+        ___qtablewidgetitem19 = self.tableWidget_2.item(0, 0)
+        ___qtablewidgetitem19.setText(QCoreApplication.translate("MainWindow", u"Mataas na Bayan", None));
+        self.tableWidget_2.setSortingEnabled(__sortingEnabled)
+
+    # retranslateUi
+

@@ -1,0 +1,9 @@
+login.ui = login_ui.py
+sidebar2_ui = sidebar2_ui.py
+splash_screen.ui = ui_splash_screen2.py'
+
+
+icons8
+
+pyside6-uic dasdasd.ui -o dasdas.py
+pyuic6 faasfa.ui -o fasfsa.py = display 

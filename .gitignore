@@ -1,0 +1,16 @@
+__pycache__/
+.venv/
+.env
+build/
+dist/
+*.spec
+*.pyc
+logs/
+log.txt
+*.xlsx
+*.accdb
+*.pdf
+*.png
+*.ico
+# Keep SQL dumps if you want them on GitHub, otherwise un-comment below:
+# *.sql

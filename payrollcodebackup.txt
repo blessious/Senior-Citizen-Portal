@@ -1,0 +1,154 @@
+from openpyxl import load_workbook
+import mysql.connector
+import shutil
+import os
+import sys
+import calendar
+from datetime import datetime
+from dateutil.relativedelta import relativedelta  # For accurate date calculation
+from pathlib import Path
+
+
+class DatabaseConnection:
+    def __init__(self):
+        try:
+            self._host = "localhost"
+            self._user = "root"
+            self._password = "1234"
+            self._database = "db_senior"
+
+            self.connection = mysql.connector.connect(
+                host=self._host,
+                user=self._user,
+                password=self._password,
+                database=self._database
+            )
+
+            if self.connection.is_connected():
+                print("Successfully connected to the database.")
+            else:
+                print("Failed to connect to the database.")
+        except mysql.connector.Error as e:
+            print(f"Error: {e}")
+            self.connection = None
+
+    def fetch_birthdays_this_month(self, selected_month):
+        if not self.connection or not self.connection.is_connected():
+            print("Database connection is not active.")
+            return []
+
+        try:
+            query = """
+                SELECT first_name, last_name, gender, address, birthday, brgy_id
+                FROM senior_citizens_new 
+                WHERE hidden = FALSE AND MONTH(birthday) = %s
+            """
+            cursor = self.connection.cursor(dictionary=True)
+            cursor.execute(query, (selected_month,))
+            result = cursor.fetchall()
+            cursor.close()
+
+            if result:
+                print("Birthdays this month fetched successfully.")
+            else:
+                print("No birthdays this month found.")
+            
+            return result
+        except mysql.connector.Error as e:
+            print(f"Error fetching birthdays: {e}")
+            return []
+
+# Parse month argument
+if len(sys.argv) < 2:
+    print("No month provided. Exiting.")
+    exit()
+
+month_name = sys.argv[1]
+try:
+    month_number = list(calendar.month_name).index(month_name)
+except ValueError:
+    print(f"Invalid month name: {month_name}")
+    exit()
+
+# Define file paths
+template_path = r'C:\Users\admin\Desktop\PAYROLL_FOLDER\PAYROLLSYSTEM.xlsx'
+
+# Use provided month and current year
+current_month_year = f"{month_name}-{datetime.now().year}"
+copy_base_path = os.path.join(r'C:\Users\admin\Desktop\PAYROLL_FOLDER', f'{current_month_year}_')
+
+try:
+    shutil.copy(template_path, f'{copy_base_path}1.xlsx')
+    wb = load_workbook(f'{copy_base_path}1.xlsx')
+    ws = wb.active
+    print(f"Template workbook loaded successfully and copied to {copy_base_path}1.xlsx.")
+except Exception as e:
+    print(f"Error loading or copying template workbook: {e}")
+    exit(1)
+
+ws['AF11'] = "WORKING"
+print("Set 'WORKING' in AF11.")
+
+db = DatabaseConnection()
+birthdays = db.fetch_birthdays_this_month(month_number)
+
+if birthdays:
+    current_year = datetime.now().year
+    current_date = datetime(current_year, month_number, 1)
+    
+    turning_60 = []
+    for senior in birthdays:
+        birth_date = senior['birthday']
+        if birth_date.month == month_number:
+            turning_60_date = birth_date + relativedelta(years=60)
+            if turning_60_date.month == month_number and turning_60_date.year == current_year:
+                turning_60.append(senior)
+    
+    if turning_60:
+        print("People turning 60 this month:")
+        row_num = 11
+        file_count = 1
+        for i, senior in enumerate(turning_60):
+            if i > 0 and i % 10 == 0:
+                wb.save(f'{copy_base_path}{file_count}.xlsx')
+                print(f"Excel file saved as {copy_base_path}{file_count}.xlsx.")
+                shutil.copy(template_path, f'{copy_base_path}{file_count + 1}.xlsx')
+                wb = load_workbook(f'{copy_base_path}{file_count + 1}.xlsx')
+                ws = wb.active
+                file_count += 1
+                row_num = 11
+
+            print(f"{senior['first_name']} {senior['last_name']}")
+
+            cell_b = ws[f'B{row_num}']
+            cell_h = ws[f'H{row_num}']
+            cell_o = ws[f'O{row_num}']
+            cell_s = ws[f'S{row_num}']
+            cell_y = ws[f'Y{row_num}']
+
+            def get_top_left_cell(cell):
+                for merged_range in ws.merged_cells.ranges:
+                    if cell.coordinate in merged_range:
+                        return ws.cell(row=merged_range.min_row, column=merged_range.min_col)
+                return cell
+
+            cell_b = get_top_left_cell(cell_b)
+            cell_h = get_top_left_cell(cell_h)
+            cell_o = get_top_left_cell(cell_o)
+            cell_s = get_top_left_cell(cell_s)
+            cell_y = get_top_left_cell(cell_y)
+
+            cell_b.value = f"{senior['first_name']} {senior['last_name']}"
+            cell_h.value = senior['address']
+            cell_o.value = senior['birthday'].strftime('%Y-%m-%d')
+            cell_s.value = senior['brgy_id']
+            cell_y.value = senior['gender']
+            
+            row_num += 1
+
+        wb.save(f'{copy_base_path}{file_count}.xlsx')
+        print(f"Excel file saved as {copy_base_path}{file_count}.xlsx.")
+    else:
+        print("No one is turning 60 this month.")
+else:
+    print("No birthdays fetched, skipping Excel updates.")

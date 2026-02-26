@@ -1,0 +1,5 @@
+SSS - checkbox GSIS Social Pension
+PVC ID
+payroll per month - jan - dec
+deceased, auto delete
+summary sss, gsis
